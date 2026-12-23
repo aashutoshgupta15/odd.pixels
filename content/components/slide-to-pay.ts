@@ -12,6 +12,7 @@ export const slideToPay: ComponentEntry = {
   description:
     "A payment slider with a coin in a paper bill. Punch the coin out, slide it into the slot, and a receipt prints when the payment goes through.",
   teaser: "Punch the coin out of the bill, slide it in, and get a receipt.",
+  keywords: "button payment checkout swipe confirm money buy shop range",
   controls: [
     { key: "amount", label: "Amount", type: "text", value: AMOUNT, maxLength: 12 },
     { key: "label", label: "Words on the track", type: "text", value: LABEL, maxLength: 18 },

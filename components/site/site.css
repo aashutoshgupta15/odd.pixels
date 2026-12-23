@@ -101,7 +101,7 @@
   grid-template-columns: 7fr 5fr;
   gap: 32px 24px;
   align-items: end;
-  margin-bottom: clamp(96px, 14vw, 216px);
+  margin-bottom: clamp(72px, 9vw, 136px);
 }
 .head p {
   color: var(--soft);
@@ -111,6 +111,42 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(112px, 14vw, 216px) clamp(40px, 8vw, 136px);
+}
+.search {
+  position: relative;
+  scroll-margin-top: 48px;
+  max-width: 440px;
+  margin-bottom: clamp(80px, 10vw, 152px);
+}
+.search label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--soft);
+}
+.search input {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid var(--field);
+  border-radius: 0;
+  background: var(--card);
+  color: var(--ink);
+  font: 16px/1.2 var(--body);
+}
+.search input::placeholder {
+  color: var(--soft);
+}
+.search [role="status"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.nothing p {
+  max-width: 46ch;
+  margin-top: 16px;
+  color: var(--soft);
 }
 .pause {
   min-height: 44px;
@@ -132,8 +168,8 @@
   position: relative;
   overflow: hidden;
 }
-/* the first page shows only the map, without its words and buttons */
-.screen [data-slot="lost-map-404"] > :not([data-scene]) {
+/* the first page shows only the scene, without its words and buttons */
+.screen :is([data-slot="lost-map-404"], [data-slot="mailroom-upload"]) > :not([data-scene]) {
   display: none !important;
 }
 .cursor {

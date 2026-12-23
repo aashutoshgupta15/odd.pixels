@@ -13,6 +13,7 @@ export const lostMap404: ComponentEntry = {
   description:
     "A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening.",
   teaser: "A crumpled map opens into a town, and a small car finds the way home.",
+  keywords: "error not found empty town car three webgl",
   controls: [
     { key: "title", label: "Title", type: "text", value: TITLE, maxLength: 40 },
     { key: "banner", label: "On the plane’s banner", type: "text", value: BANNER, maxLength: 24 },

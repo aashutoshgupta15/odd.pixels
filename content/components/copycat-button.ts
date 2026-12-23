@@ -10,6 +10,7 @@ export const copycatButton: ComponentEntry = {
   description:
     "A copy button with a cat on it. Press it and the cat reaches over, grabs a copy of your text and holds it up to show you.",
   teaser: "A cat grabs a copy of your text, and holds it up to show you.",
+  keywords: "clipboard code snippet share animal",
   controls: [
     { key: "value", label: "Text to copy", type: "text", value: VALUE, maxLength: 16 },
     {

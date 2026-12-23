@@ -10,6 +10,7 @@ export const holdToScribble: ComponentEntry = {
   description:
     "A delete button drawn by a pencil. Hold it and the pencil scribbles it out, then turns round and rubs it off the page.",
   teaser: "A pencil draws this delete button. Hold it down, and it gets rubbed out.",
+  keywords: "button hold press confirm remove trash bin eraser",
   controls: [
     { key: "label", label: "Words", type: "text", value: LABEL, maxLength: 18 },
     {

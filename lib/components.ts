@@ -1,6 +1,7 @@
 import { copycatButton } from "@/content/components/copycat-button";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { lostMap404 } from "@/content/components/lost-map-404";
+import { mailroomUpload } from "@/content/components/mailroom-upload";
 import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import type { Values } from "@/lib/usage";
@@ -27,6 +28,8 @@ export interface ComponentEntry {
   description: string;
   /** A shorter line for the card on the first page. */
   teaser: string;
+  /** Other words people may search for, with spaces between them. */
+  keywords: string;
   controls: Control[];
   props: Prop[];
   notes: string[];
@@ -45,7 +48,17 @@ export const components: ComponentEntry[] = [
   lostMap404,
   copycatButton,
   slideToPay,
+  mailroomUpload,
 ];
+
+/** The components that have every word someone typed, or the start of it. */
+export function findComponents(typed: string) {
+  const words = typed.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+  return components.filter(({ name, description, teaser, keywords }) => {
+    const text = ` ${[name, description, teaser, keywords].join(" ").toLowerCase()}`;
+    return words.every((word) => new RegExp(`[^\\p{L}\\p{N}]${word}`, "u").test(text));
+  });
+}
 
 export const getComponent = (slug: string) => components.find((c) => c.slug === slug);
 
