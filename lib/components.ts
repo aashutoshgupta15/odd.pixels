@@ -1,3 +1,4 @@
+import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import type { Values } from "@/lib/usage";
 
@@ -35,7 +36,7 @@ export interface ComponentEntry {
 }
 
 /** Released components, in the order they appear on the site. */
-export const components: ComponentEntry[] = [spotlightCard];
+export const components: ComponentEntry[] = [spotlightCard, holdToScribble];
 
 export const getComponent = (slug: string) => components.find((c) => c.slug === slug);
 

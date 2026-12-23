@@ -1,7 +1,7 @@
 // Checks that every component is complete, and that all its parts agree.
 // Run with: npm run registry:check
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { demos } from "@/components/demos";
+import { demos, plays } from "@/components/demos";
 import { components } from "@/lib/components";
 import { REACT_MARKER, getSource } from "@/lib/source";
 
@@ -38,6 +38,7 @@ async function main() {
     const code = read(file);
 
     expect(demos[slug], `${slug}: no demo in components/demos/index.tsx`);
+    expect(plays[slug], `${slug}: no play in components/demos/index.tsx`);
     expect(item.title === entry.name, `${slug}: the title differs from registry.json`);
     expect(
       item.description === entry.description,

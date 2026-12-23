@@ -9,9 +9,10 @@
 
 ## Components
 
-| Component                                          | What it is                                                                                                 |
-| -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| [Spotlight card](components/ui/spotlight-card.tsx) | Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully. |
+| Component                                              | What it is                                                                                                             |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| [Spotlight card](components/ui/spotlight-card.tsx)     | Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully.             |
+| [Hold to scribble](components/ui/hold-to-scribble.tsx) | A delete button drawn by a pencil. Hold it and the pencil scribbles it out, then turns round and rubs it off the page. |
 
 More will follow, one at a time.
 

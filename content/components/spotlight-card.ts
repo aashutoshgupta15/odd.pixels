@@ -8,7 +8,7 @@ export const spotlightCard: ComponentEntry = {
   name: "Spotlight card",
   description:
     "Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully.",
-  teaser: "There is a second card under the first. Tap to open it.",
+  teaser: "A light finds the card underneath, and a tap opens it.",
   controls: [
     { key: "front", label: "On top", type: "text", value: "Nothing to see here.", maxLength: 40 },
     { key: "under", label: "Underneath", type: "text", value: "Well, you looked.", maxLength: 40 },

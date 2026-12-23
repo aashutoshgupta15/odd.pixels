@@ -62,7 +62,7 @@ export function Hero() {
           </div>
         </div>
         <div className="soon">
-          <strong>First component out now</strong>
+          <strong>Two components out now</strong>
           <p ref={say} aria-live="polite">
             One pixel is out of place. Drag it home.
           </p>

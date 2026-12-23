@@ -15,6 +15,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "hold-to-scribble",
+      "type": "registry:ui",
+      "title": "Hold to scribble",
+      "author": "Aashutosh Gupta",
+      "description": "A delete button drawn by a pencil. Hold it and the pencil scribbles it out, then turns round and rubs it off the page.",
+      "files": [
+        {
+          "path": "components/ui/hold-to-scribble.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

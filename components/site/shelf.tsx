@@ -1,29 +1,37 @@
-import Link from "next/link";
-import { Demo } from "@/components/demos";
-import { components, defaultValues } from "@/lib/components";
+"use client";
 
-/** Every released component, live, on the first page. */
+import { useState } from "react";
+import { Showcase } from "@/components/site/showcase";
+import { components } from "@/lib/components";
+
+/** Every released component, playing by itself, on the first page. */
 export function Shelf() {
+  const [paused, setPaused] = useState(false);
+  const [take, setTake] = useState(0);
+
+  function toggle() {
+    if (paused) setTake(take + 1);
+    setPaused(!paused);
+  }
+
   return (
     <section className="shelf" id="components">
       <div className="wrap">
         <div className="head">
-          <h2>The first one is ready</h2>
-          <p>
-            Try the spotlight card here, then copy its code for React or plain HTML. More will
-            follow, one at a time.
-          </p>
+          <h2>The first two are ready</h2>
+          <div>
+            <p>
+              Watch them work here, then open one to try it yourself and copy the code. More will
+              follow, one at a time.
+            </p>
+            <button className="pause" type="button" onClick={toggle}>
+              {paused ? "Play the demos" : "Pause the demos"}
+            </button>
+          </div>
         </div>
         <ul className="grid">
-          {components.map((c) => (
-            <li key={c.slug}>
-              <Demo slug={c.slug} values={defaultValues(c)} />
-              <h3>{c.name}</h3>
-              <p>{c.teaser}</p>
-              <Link className="get" href={`/components/${c.slug}`}>
-                Get the {c.name.toLowerCase()}
-              </Link>
-            </li>
+          {components.map((entry) => (
+            <Showcase key={entry.slug} entry={entry} paused={paused} take={take} />
           ))}
         </ul>
       </div>
