@@ -35,12 +35,8 @@
       "title": "Lost map 404",
       "author": "Aashutosh Gupta",
       "description": "A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening.",
-      "dependencies": [
-        "three"
-      ],
-      "devDependencies": [
-        "@types/three"
-      ],
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
       "files": [
         {
           "path": "components/ui/lost-map-404.tsx",
@@ -83,6 +79,19 @@
       "files": [
         {
           "path": "components/ui/ticket-punch-code.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "second-thoughts",
+      "type": "registry:ui",
+      "title": "Second thoughts",
+      "author": "Aashutosh Gupta",
+      "description": "A list where delete can be undone. A deleted note crumples into a ball and rolls from note to note towards a bin. Undo it, or catch it, before it drops in.",
+      "files": [
+        {
+          "path": "components/ui/second-thoughts.tsx",
           "type": "registry:ui"
         }
       ]

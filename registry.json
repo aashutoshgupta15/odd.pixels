@@ -82,6 +82,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "second-thoughts",
+      "type": "registry:ui",
+      "title": "Second thoughts",
+      "author": "Aashutosh Gupta",
+      "description": "A list where delete can be undone. A deleted note crumples into a ball and rolls from note to note towards a bin. Undo it, or catch it, before it drops in.",
+      "files": [
+        {
+          "path": "components/ui/second-thoughts.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

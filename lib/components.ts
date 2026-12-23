@@ -1,6 +1,7 @@
 import { copycatButton } from "@/content/components/copycat-button";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { lostMap404 } from "@/content/components/lost-map-404";
+import { secondThoughts } from "@/content/components/second-thoughts";
 import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
@@ -49,6 +50,7 @@ export const components: ComponentEntry[] = [
   copycatButton,
   slideToPay,
   ticketPunchCode,
+  secondThoughts,
 ];
 
 /** The components that have every word someone typed, or the start of it. */

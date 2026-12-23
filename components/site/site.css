@@ -222,7 +222,7 @@
 .showcase:hover h3 svg {
   transform: translate(3px, -3px);
 }
-.showcase p {
+.showcase > p {
   margin-top: 8px;
   color: var(--soft);
 }
@@ -257,6 +257,32 @@
 }
 .demo small {
   font-size: 24px;
+}
+/* a list needs its own height, and room above it for a ball */
+.detail .demo:has(.desk) {
+  height: auto;
+}
+.demo .desk {
+  grid-template-columns: minmax(0, 1fr);
+  place-items: start stretch;
+  min-height: 604px;
+  padding-top: 64px;
+}
+/* on the first page the whole list is shown smaller, to fit the card */
+.demo .desk.small {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  container-type: size;
+}
+.desk.small > * {
+  --scale: tan(atan2(100cqh, 490px));
+  top: calc(46px * var(--scale));
+  left: 50%;
+  translate: -50% 0;
+  max-width: calc(100cqw / var(--scale)) !important;
+  transform: scale(var(--scale));
+  transform-origin: 50% 0;
 }
 
 .connect {
