@@ -121,6 +121,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "tin-can-notice",
+      "type": "registry:ui",
+      "title": "Tin can notice",
+      "author": "Aashutosh Gupta",
+      "description": "A notice for when the connection drops. The string between two tin cans writes “offline”. Back online, it snaps tight, and the changes that waited slide along it.",
+      "files": [
+        {
+          "path": "components/ui/tin-can-notice.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

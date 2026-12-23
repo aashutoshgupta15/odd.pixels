@@ -20,6 +20,7 @@
 | [Second thoughts](components/ui/second-thoughts.tsx)     | A list where delete can be undone. A deleted note crumples into a ball and rolls from note to note towards a bin. Undo it, or catch it, before it drops in.                       |
 | [Tape range](components/ui/tape-range.tsx)               | A price or size filter made from a tailor’s tape. Roll the ends in to narrow the range, slide the middle to move it, or type on the tags. Every button on the cloth is a product. |
 | [Kettle loader](components/ui/kettle-loader.tsx)         | A loader for things worth waiting for. The steam writes the real percentage, and at 100 the kettle whistles and pours a glass of chai. It has sound, too.                         |
+| [Tin can notice](components/ui/tin-can-notice.tsx)       | A notice for when the connection drops. The string between two tin cans writes “offline”. Back online, it snaps tight, and the changes that waited slide along it.                |
 
 More will follow, one at a time.
 

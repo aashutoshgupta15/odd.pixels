@@ -7,6 +7,7 @@ import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import { tapeRange } from "@/content/components/tape-range";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
+import { tinCanNotice } from "@/content/components/tin-can-notice";
 import type { Values } from "@/lib/usage";
 
 /** A setting people can change on the component page. */
@@ -55,6 +56,7 @@ export const components: ComponentEntry[] = [
   secondThoughts,
   tapeRange,
   kettleLoader,
+  tinCanNotice,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

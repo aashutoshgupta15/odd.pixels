@@ -356,7 +356,12 @@
 }
 
 /* these have their own height, and stay in the middle */
-.demo .desk:not(.small):has([data-slot="tape-range"], [data-slot="kettle-loader"]) {
+.demo
+  .desk:not(.small):has(
+    [data-slot="tape-range"],
+    [data-slot="kettle-loader"],
+    [data-slot="tin-can-notice"]
+  ) {
   min-height: 0;
   padding-block: clamp(32px, 6vw, 88px);
 }
@@ -370,6 +375,13 @@
   position: relative;
   --scale: tan(atan2(100cqh, 580px));
   top: calc(20px * var(--scale));
+}
+/* the notice comes and goes, so its place is kept */
+.room {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  min-height: 330px;
 }
 /* buttons that belong to a demo, not to the component */
 .switches {
