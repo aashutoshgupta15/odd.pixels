@@ -56,6 +56,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "slide-to-pay",
+      "type": "registry:ui",
+      "title": "Slide to pay",
+      "author": "Aashutosh Gupta",
+      "description": "A payment slider with a coin in a paper bill. Punch the coin out, slide it into the slot, and a receipt prints when the payment goes through.",
+      "files": [
+        {
+          "path": "components/ui/slide-to-pay.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

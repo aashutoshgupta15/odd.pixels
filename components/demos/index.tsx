@@ -4,6 +4,7 @@ import type { Values } from "@/lib/usage";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
+import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
 
 export interface DemoProps {
@@ -20,6 +21,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "hold-to-scribble": HoldToScribbleDemo,
   "lost-map-404": LostMap404Demo,
   "copycat-button": CopycatButtonDemo,
+  "slide-to-pay": SlideToPayDemo,
 };
 
 /** How each demo plays by itself on the first page, by slug. */
@@ -28,6 +30,7 @@ export const plays: Record<string, Play> = {
   "hold-to-scribble": playHoldToScribble,
   "lost-map-404": playLostMap404,
   "copycat-button": playCopycatButton,
+  "slide-to-pay": playSlideToPay,
 };
 
 export function Demo({ slug, ...props }: DemoProps & { slug: string }) {

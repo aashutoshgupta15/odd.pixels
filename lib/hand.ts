@@ -7,6 +7,8 @@ export interface Hand {
   tap: (selector: string) => void;
   /** Presses for this long, then lets go. */
   press: (ms: number) => Promise<void>;
+  /** Moves while pressing, holds on for a moment, then lets go. */
+  drag: (x: number, y: number, ms: number) => Promise<void>;
   wait: (ms: number) => Promise<void>;
   /** Waits for the component to be ready. */
   until: (ready: (component: HTMLElement) => boolean) => Promise<void>;
@@ -34,6 +36,11 @@ export function playDemo(box: HTMLElement, cursor: HTMLElement, play: Play): () 
         ? new MouseEvent(type, { ...where, detail: 1 })
         : new PointerEvent(type, { ...where, button: 0 }),
     );
+  };
+  const hold = () => {
+    pressed = true;
+    cursor.dataset.pressed = "";
+    send("pointerdown");
   };
   const release = () => {
     if (!pressed) return;
@@ -70,12 +77,16 @@ export function playDemo(box: HTMLElement, cursor: HTMLElement, play: Play): () 
     },
     tap: (selector) => root.querySelector<HTMLButtonElement>(selector)?.click(),
     async press(ms) {
-      pressed = true;
-      cursor.dataset.pressed = "";
-      send("pointerdown");
+      hold();
       await hand.wait(ms);
       release();
       send("click");
+    },
+    async drag(x, y, ms) {
+      hold();
+      await hand.move(x, y, ms);
+      await hand.wait(200);
+      release();
     },
     wait: (ms) => frames((elapsed) => elapsed >= ms),
     until: (ready) => frames(() => ready(root)),

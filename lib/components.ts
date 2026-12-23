@@ -1,6 +1,7 @@
 import { copycatButton } from "@/content/components/copycat-button";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { lostMap404 } from "@/content/components/lost-map-404";
+import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import type { Values } from "@/lib/usage";
 
@@ -43,6 +44,7 @@ export const components: ComponentEntry[] = [
   holdToScribble,
   lostMap404,
   copycatButton,
+  slideToPay,
 ];
 
 export const getComponent = (slug: string) => components.find((c) => c.slug === slug);
