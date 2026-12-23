@@ -27,7 +27,7 @@ export interface ComponentEntry {
   name: string;
   /** One sentence saying what it is. Same text as in registry.json. */
   description: string;
-  /** A shorter line for the card on the first page. */
+  /** A shorter line for its card. */
   teaser: string;
   /** Other words people may search for, with spaces between them. */
   keywords: string;
@@ -49,6 +49,15 @@ export const components: ComponentEntry[] = [
   lostMap404,
   copycatButton,
   slideToPay,
+  ticketPunchCode,
+  secondThoughts,
+];
+
+/** The ones shown on the first page. The last place there goes to a link to all of them. */
+export const featured = [
+  holdToScribble,
+  lostMap404,
+  copycatButton,
   ticketPunchCode,
   secondThoughts,
 ];

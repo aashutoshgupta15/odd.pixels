@@ -1,14 +1,14 @@
-.detail {
+:is(.detail, .index) {
   padding-bottom: clamp(152px, 18vw, 280px);
 }
-.detail h1 {
+:is(.detail, .index) h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35em 0.6em;
   padding-top: clamp(64px, 9vw, 144px);
   font-size: clamp(34px, 5.4vw, 76px);
 }
-.detail h1 svg {
+:is(.detail, .index) h1 svg {
   height: 1em;
   width: auto;
   fill: currentColor;

@@ -92,9 +92,20 @@
   color: var(--soft);
 }
 
-/* released components */
+/* sections of the first page */
 .shelf {
   padding-block: clamp(152px, 22vw, 340px);
+}
+.landing {
+  padding-bottom: clamp(152px, 22vw, 340px);
+}
+.landing svg {
+  display: block;
+  width: 100%;
+  fill: #363636;
+}
+.landing svg rect {
+  fill: var(--orange);
 }
 .head {
   display: grid;
@@ -107,16 +118,75 @@
   color: var(--soft);
   max-width: 46ch;
 }
+.head strong {
+  color: var(--ink);
+  font-weight: 500;
+}
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(112px, 14vw, 216px) clamp(40px, 8vw, 136px);
 }
+/* five components and a way to the rest */
+.grid.short {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(72px, 7vw, 112px) clamp(32px, 4vw, 64px);
+}
+.short .demo {
+  height: clamp(280px, 23vw, 360px);
+  font-size: clamp(26px, 2.2vw, 34px);
+}
+.all a {
+  position: relative;
+  display: flex;
+  align-items: end;
+  height: 100%;
+  min-height: 280px;
+  padding: clamp(24px, 2.2vw, 32px);
+  background: var(--orange);
+  color: #000;
+  font: 500 clamp(32px, 2.9vw, 44px)/1.05 var(--display);
+  letter-spacing: -0.025em;
+  text-decoration: none;
+}
+.all svg {
+  position: absolute;
+  top: clamp(24px, 2.2vw, 32px);
+  right: clamp(24px, 2.2vw, 32px);
+  width: clamp(84px, 7vw, 112px);
+  overflow: visible;
+}
+.all rect {
+  transform: translate(-2px, 1px);
+  transition: transform 0.25s;
+}
+.all a:is(:hover, :focus-visible) rect {
+  transform: none;
+}
+
+/* the page with every component */
+.library {
+  margin-top: clamp(72px, 9vw, 136px);
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px 32px;
+  margin-bottom: clamp(80px, 10vw, 152px);
+}
+.tools .pause {
+  min-height: 52px;
+  margin: 0;
+}
+.library .nothing h3 {
+  font-size: 24px;
+}
 .search {
   position: relative;
+  flex: 0 1 440px;
   scroll-margin-top: 48px;
-  max-width: 440px;
-  margin-bottom: clamp(80px, 10vw, 152px);
 }
 .search label {
   display: block;
@@ -168,7 +238,7 @@
   position: relative;
   overflow: hidden;
 }
-/* the first page shows only the scene, without its words and buttons */
+/* a card shows only the scene, without its words and buttons */
 .screen :is([data-slot="lost-map-404"], [data-slot="ticket-punch-code"]) > :not([data-scene]) {
   display: none !important;
 }
@@ -268,7 +338,7 @@
   min-height: 604px;
   padding-top: 64px;
 }
-/* on the first page the whole list is shown smaller, to fit the card */
+/* on a card the whole list is shown smaller, to fit the card */
 .demo .desk.small {
   display: block;
   min-height: 0;
@@ -322,6 +392,11 @@
     height: auto !important;
   }
 }
+@media (max-width: 1100px) {
+  .grid.short {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 @media (max-width: 760px) {
   .head {
     grid-template-columns: minmax(0, 1fr);
@@ -333,9 +408,16 @@
     grid-column: 1 / -1;
   }
 }
-@media (max-width: 480px) {
+@media (max-width: 640px) {
   .bar > span {
-    max-width: 22ch;
+    display: none;
+  }
+  .hero .bar {
+    min-height: 112px;
+  }
+  .hero .bar nav {
+    flex: 1;
+    justify-content: space-between;
   }
 }
 

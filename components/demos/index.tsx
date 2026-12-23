@@ -13,7 +13,7 @@ export interface DemoProps {
   values: Values;
   /** Stops demos that move by themselves. The others only move when they are used. */
   paused?: boolean;
-  /** On the first page the demo plays by itself, so it mustn't touch the visitor's clipboard. */
+  /** On a card the demo plays by itself, so it mustn't touch the visitor's clipboard. */
   pretend?: boolean;
 }
 
@@ -28,7 +28,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "second-thoughts": SecondThoughtsDemo,
 };
 
-/** How each demo plays by itself on the first page, by slug. */
+/** How each demo plays by itself on its card, by slug. */
 export const plays: Record<string, Play> = {
   "spotlight-card": playSpotlightCard,
   "hold-to-scribble": playHoldToScribble,

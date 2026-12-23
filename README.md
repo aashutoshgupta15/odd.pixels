@@ -54,12 +54,13 @@ Then open [localhost:3000](http://localhost:3000).
 
 ```
 app/                    pages of the site
+  components/           every component, with a search box
   components/[slug]/    the page every component gets
 components/
   ui/                   the components people install, one file each
   demos/                a live demo for each component
   docs/                 parts of a component page
-  site/                 parts of the first page
+  site/                 parts of the first page and the components page
 content/components/     the words, settings and code samples for each component
 lib/                    shared code, including the list of released components
 registry.json           what the shadcn CLI can install

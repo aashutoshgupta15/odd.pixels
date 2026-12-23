@@ -38,7 +38,7 @@ export default async function ComponentPage({ params }: Props) {
   return (
     <main className="detail wrap">
       <header className="bar">
-        <Link href="/#components">Back to Oddpixels</Link>
+        <Link href="/components">All components</Link>
         <a href={repoUrl}>GitHub</a>
       </header>
       <PixelTitle>{entry.name}</PixelTitle>

@@ -1,5 +1,6 @@
 import { Connect } from "@/components/site/connect";
 import { Hero } from "@/components/site/hero";
+import { LandingPages } from "@/components/site/landing-pages";
 import { Shelf } from "@/components/site/shelf";
 
 export default function Home() {
@@ -7,6 +8,7 @@ export default function Home() {
     <main>
       <Hero />
       <Shelf />
+      <LandingPages />
       <Connect />
     </main>
   );

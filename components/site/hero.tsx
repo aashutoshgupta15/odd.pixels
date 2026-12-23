@@ -41,6 +41,7 @@ export function Hero() {
           <span>Interfaces, interactions &amp; other experiments</span>
           <nav aria-label="Main">
             <a href="#components">Components</a>
+            <a href="#landing-pages">Landing pages</a>
             <a href={repoUrl}>GitHub</a>
           </nav>
         </header>

@@ -7,7 +7,7 @@ import { type ComponentEntry, defaultValues } from "@/lib/components";
 import { playDemo } from "@/lib/hand";
 
 /**
- * A component on the first page. It plays by itself, and the whole card opens its page.
+ * A component on the first page or in the full list. It plays by itself, and the whole card opens its page.
  * A new `take` starts the demo again from the beginning.
  */
 export function Showcase({
