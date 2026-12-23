@@ -360,7 +360,8 @@
   .desk:not(.small):has(
     [data-slot="tape-range"],
     [data-slot="kettle-loader"],
-    [data-slot="tin-can-notice"]
+    [data-slot="tin-can-notice"],
+    [data-slot="fishing-search"]
   ) {
   min-height: 0;
   padding-block: clamp(32px, 6vw, 88px);
@@ -369,6 +370,11 @@
   --scale: tan(atan2(100cqh, 500px));
   top: calc(43px * var(--scale));
   max-width: calc(100cqw / var(--scale) - 48px) !important;
+}
+
+.desk.small > [data-slot="fishing-search"] {
+  --scale: tan(atan2(100cqh, 604px));
+  top: calc(20px * var(--scale));
 }
 
 .desk.small > [data-slot="kettle-loader"] {

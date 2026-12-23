@@ -13,6 +13,7 @@
 - Tape range, the eighth component.
 - Kettle loader, the ninth component, with sound.
 - Tin can notice, the tenth component.
+- Fishing search, the eleventh component.
 - A page with every component and a search box. The first page shows five of them.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.

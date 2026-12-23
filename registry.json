@@ -134,6 +134,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "fishing-search",
+      "type": "registry:ui",
+      "title": "Fishing search",
+      "author": "Aashutosh Gupta",
+      "description": "A search box in a boat. Every result is a fish of its own, and the hook hangs by the one that’s selected. Pick it to pull it out of the water. Find nothing, and up comes an old boot.",
+      "files": [
+        {
+          "path": "components/ui/fishing-search.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
