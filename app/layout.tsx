@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   authors: [{ name: site.author, url: site.linkedin }],
   openGraph: { siteName: site.name, type: "website", locale: "en" },
   twitter: { card: "summary_large_image" },
+  // Proves to Google Search Console who owns the site.
+  verification: { google: "s-iWuZHz7YyezzB8pGFslsJjoJme_HHyEYwIjE0w3UU" },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
