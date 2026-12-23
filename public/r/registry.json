@@ -95,6 +95,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "tape-range",
+      "type": "registry:ui",
+      "title": "Tape range",
+      "author": "Aashutosh Gupta",
+      "description": "A price or size filter made from a tailor’s tape. Roll the ends in to narrow the range, slide the middle to move it, or type on the tags. Every button on the cloth is a product.",
+      "files": [
+        {
+          "path": "components/ui/tape-range.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

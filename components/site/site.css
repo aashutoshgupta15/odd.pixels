@@ -355,6 +355,17 @@
   transform-origin: 50% 0;
 }
 
+/* the tape has its own height, and hangs in the middle */
+.demo .desk:not(.small):has([data-slot="tape-range"]) {
+  min-height: 0;
+  padding-block: clamp(32px, 6vw, 88px);
+}
+.desk.small > [data-slot="tape-range"] {
+  --scale: tan(atan2(100cqh, 500px));
+  top: calc(43px * var(--scale));
+  max-width: calc(100cqw / var(--scale) - 48px) !important;
+}
+
 .connect {
   padding-bottom: clamp(152px, 22vw, 340px);
 }

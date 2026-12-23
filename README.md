@@ -9,15 +9,16 @@
 
 ## Components
 
-| Component                                                | What it is                                                                                                                                                  |
-| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Spotlight card](components/ui/spotlight-card.tsx)       | Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully.                                                  |
-| [Hold to scribble](components/ui/hold-to-scribble.tsx)   | A delete button drawn by a pencil. Hold it and the pencil scribbles it out, then turns round and rubs it off the page.                                      |
-| [Lost map 404](components/ui/lost-map-404.tsx)           | A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening.                    |
-| [Copycat button](components/ui/copycat-button.tsx)       | A copy button with a cat on it. Press it and the cat reaches over, grabs a copy of your text and holds it up to show you.                                   |
-| [Slide to pay](components/ui/slide-to-pay.tsx)           | A payment slider with a coin in a paper bill. Punch the coin out, slide it into the slot, and a receipt prints when the payment goes through.               |
-| [Ticket punch code](components/ui/ticket-punch-code.tsx) | An input for one-time codes. A press punches each digit out of a paper ticket. The right code tears off the stub, and a wrong one jams the press.           |
-| [Second thoughts](components/ui/second-thoughts.tsx)     | A list where delete can be undone. A deleted note crumples into a ball and rolls from note to note towards a bin. Undo it, or catch it, before it drops in. |
+| Component                                                | What it is                                                                                                                                                                        |
+| -------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Spotlight card](components/ui/spotlight-card.tsx)       | Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully.                                                                        |
+| [Hold to scribble](components/ui/hold-to-scribble.tsx)   | A delete button drawn by a pencil. Hold it and the pencil scribbles it out, then turns round and rubs it off the page.                                                            |
+| [Lost map 404](components/ui/lost-map-404.tsx)           | A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening.                                          |
+| [Copycat button](components/ui/copycat-button.tsx)       | A copy button with a cat on it. Press it and the cat reaches over, grabs a copy of your text and holds it up to show you.                                                         |
+| [Slide to pay](components/ui/slide-to-pay.tsx)           | A payment slider with a coin in a paper bill. Punch the coin out, slide it into the slot, and a receipt prints when the payment goes through.                                     |
+| [Ticket punch code](components/ui/ticket-punch-code.tsx) | An input for one-time codes. A press punches each digit out of a paper ticket. The right code tears off the stub, and a wrong one jams the press.                                 |
+| [Second thoughts](components/ui/second-thoughts.tsx)     | A list where delete can be undone. A deleted note crumples into a ball and rolls from note to note towards a bin. Undo it, or catch it, before it drops in.                       |
+| [Tape range](components/ui/tape-range.tsx)               | A price or size filter made from a tailor’s tape. Roll the ends in to narrow the range, slide the middle to move it, or type on the tags. Every button on the cloth is a product. |
 
 More will follow, one at a time.
 

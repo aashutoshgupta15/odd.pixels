@@ -7,6 +7,7 @@ import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
+import { playTapeRange, TapeRangeDemo } from "./tape-range";
 import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
 
 export interface DemoProps {
@@ -26,6 +27,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "slide-to-pay": SlideToPayDemo,
   "ticket-punch-code": TicketPunchCodeDemo,
   "second-thoughts": SecondThoughtsDemo,
+  "tape-range": TapeRangeDemo,
 };
 
 /** How each demo plays by itself on its card, by slug. */
@@ -37,6 +39,7 @@ export const plays: Record<string, Play> = {
   "slide-to-pay": playSlideToPay,
   "ticket-punch-code": playTicketPunchCode,
   "second-thoughts": playSecondThoughts,
+  "tape-range": playTapeRange,
 };
 
 export function Demo({ slug, ...props }: DemoProps & { slug: string }) {

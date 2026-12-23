@@ -4,6 +4,7 @@ import { lostMap404 } from "@/content/components/lost-map-404";
 import { secondThoughts } from "@/content/components/second-thoughts";
 import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
+import { tapeRange } from "@/content/components/tape-range";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
 import type { Values } from "@/lib/usage";
 
@@ -51,6 +52,7 @@ export const components: ComponentEntry[] = [
   slideToPay,
   ticketPunchCode,
   secondThoughts,
+  tapeRange,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */
