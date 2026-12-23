@@ -52,6 +52,7 @@ export function Showcase({
           slug={entry.slug}
           values={defaultValues(entry)}
           paused={!playing}
+          pretend
         />
         <span className="cursor" ref={cursor} hidden={!playing}>
           <svg viewBox="0 0 9 13" shapeRendering="crispEdges">

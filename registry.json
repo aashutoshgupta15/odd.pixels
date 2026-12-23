@@ -43,6 +43,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "copycat-button",
+      "type": "registry:ui",
+      "title": "Copycat button",
+      "author": "Aashutosh Gupta",
+      "description": "A copy button with a cat on it. Press it and the cat reaches over, grabs a copy of your text and holds it up to show you.",
+      "files": [
+        {
+          "path": "components/ui/copycat-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

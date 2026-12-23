@@ -1,15 +1,25 @@
 import type { ComponentType } from "react";
 import type { Play } from "@/lib/hand";
 import type { Values } from "@/lib/usage";
+import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
 
+export interface DemoProps {
+  values: Values;
+  /** Stops demos that move by themselves. The others only move when they are used. */
+  paused?: boolean;
+  /** On the first page the demo plays by itself, so it mustn't touch the visitor's clipboard. */
+  pretend?: boolean;
+}
+
 /** One live demo for each component, by slug. */
-export const demos: Record<string, ComponentType<{ values: Values; paused?: boolean }>> = {
+export const demos: Record<string, ComponentType<DemoProps>> = {
   "spotlight-card": SpotlightCardDemo,
   "hold-to-scribble": HoldToScribbleDemo,
   "lost-map-404": LostMap404Demo,
+  "copycat-button": CopycatButtonDemo,
 };
 
 /** How each demo plays by itself on the first page, by slug. */
@@ -17,14 +27,14 @@ export const plays: Record<string, Play> = {
   "spotlight-card": playSpotlightCard,
   "hold-to-scribble": playHoldToScribble,
   "lost-map-404": playLostMap404,
+  "copycat-button": playCopycatButton,
 };
 
-/** `paused` stops demos that move by themselves. The others only move when they are used. */
-export function Demo({ slug, values, paused }: { slug: string; values: Values; paused?: boolean }) {
+export function Demo({ slug, ...props }: DemoProps & { slug: string }) {
   const Live = demos[slug];
   return (
     <div className="demo">
-      <Live values={values} paused={paused} />
+      <Live {...props} />
     </div>
   );
 }

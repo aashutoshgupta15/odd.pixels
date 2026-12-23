@@ -1,11 +1,11 @@
 .detail {
-  padding-bottom: clamp(96px, 12vw, 180px);
+  padding-bottom: clamp(152px, 18vw, 280px);
 }
 .detail h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35em 0.6em;
-  padding-top: clamp(40px, 6vw, 96px);
+  padding-top: clamp(64px, 9vw, 144px);
   font-size: clamp(34px, 5.4vw, 76px);
 }
 .detail h1 svg {
@@ -16,10 +16,10 @@
 }
 .detail h2 {
   font-size: clamp(28px, 2.8vw, 40px);
-  margin-top: clamp(88px, 10vw, 150px);
+  margin-top: clamp(136px, 15vw, 232px);
 }
 .lead {
-  margin-top: 28px;
+  margin-top: 36px;
   max-width: 52ch;
   font-size: 18px;
   color: var(--soft);
@@ -27,14 +27,14 @@
 
 /* preview and its settings */
 .view {
-  margin-top: clamp(40px, 6vw, 88px);
+  margin-top: clamp(64px, 9vw, 136px);
 }
 .controls {
   display: flex;
   flex-wrap: wrap;
   gap: 20px 32px;
   align-items: end;
-  margin-top: 28px;
+  margin-top: 40px;
 }
 .controls label {
   display: grid;
@@ -75,7 +75,7 @@
 .tabs {
   display: flex;
   gap: 8px;
-  margin-top: 28px;
+  margin-top: 40px;
 }
 .tabs button {
   min-height: 44px;
@@ -89,7 +89,7 @@
   color: var(--bg);
 }
 .code {
-  margin-top: 36px;
+  margin-top: 56px;
 }
 .code > div {
   display: flex;
@@ -138,13 +138,13 @@ pre .string {
 .about {
   display: grid;
   grid-template-columns: 7fr 5fr;
-  gap: 0 clamp(32px, 6vw, 96px);
+  gap: 0 clamp(40px, 8vw, 136px);
 }
 dl {
-  margin: 28px 0 0;
+  margin: 48px 0 0;
 }
 dl div {
-  padding: 16px 0;
+  padding: 22px 0;
   border-top: 1px solid var(--edge);
 }
 dt {
@@ -162,10 +162,10 @@ dd {
   color: var(--soft);
 }
 .notes {
-  margin-top: 28px;
+  margin-top: 48px;
 }
 .notes li {
-  padding: 16px 0;
+  padding: 22px 0;
   border-top: 1px solid var(--edge);
   color: var(--soft);
 }
@@ -190,7 +190,7 @@ details pre {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 40px;
-  margin-top: clamp(88px, 10vw, 150px);
+  margin-top: clamp(136px, 15vw, 232px);
   font: 500 22px var(--display);
 }
 .others a {

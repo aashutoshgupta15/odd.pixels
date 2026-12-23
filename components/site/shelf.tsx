@@ -18,11 +18,11 @@ export function Shelf() {
     <section className="shelf" id="components">
       <div className="wrap">
         <div className="head">
-          <h2>The first three are ready</h2>
+          <h2>You hadn’t thought of building it this way.</h2>
           <div>
             <p>
-              Watch them work here, then open one to try it yourself and copy the code. More will
-              follow, one at a time.
+              For designers and developers. Watch each one here, then open it to try it and copy the
+              code. It’s free, for personal or paid work, and yours to change.
             </p>
             <button className="pause" type="button" onClick={toggle}>
               {paused ? "Play the demos" : "Pause the demos"}
