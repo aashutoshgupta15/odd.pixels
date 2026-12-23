@@ -355,8 +355,8 @@
   transform-origin: 50% 0;
 }
 
-/* the tape has its own height, and hangs in the middle */
-.demo .desk:not(.small):has([data-slot="tape-range"]) {
+/* these have their own height, and stay in the middle */
+.demo .desk:not(.small):has([data-slot="tape-range"], [data-slot="kettle-loader"]) {
   min-height: 0;
   padding-block: clamp(32px, 6vw, 88px);
 }
@@ -364,6 +364,39 @@
   --scale: tan(atan2(100cqh, 500px));
   top: calc(43px * var(--scale));
   max-width: calc(100cqw / var(--scale) - 48px) !important;
+}
+
+.desk.small > [data-slot="kettle-loader"] {
+  position: relative;
+  --scale: tan(atan2(100cqh, 580px));
+  top: calc(20px * var(--scale));
+}
+/* buttons that belong to a demo, not to the component */
+.switches {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 40px;
+}
+.switches button {
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--field);
+  color: var(--ink);
+  font: 16px/1.2 var(--body);
+}
+.switches button:hover {
+  border-color: var(--ink);
+}
+.switches [aria-pressed="false"] {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #000;
+}
+.switches button:disabled {
+  color: var(--soft);
+  border-color: var(--edge);
 }
 
 .connect {

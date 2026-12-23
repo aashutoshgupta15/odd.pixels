@@ -1,5 +1,6 @@
 import { copycatButton } from "@/content/components/copycat-button";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
+import { kettleLoader } from "@/content/components/kettle-loader";
 import { lostMap404 } from "@/content/components/lost-map-404";
 import { secondThoughts } from "@/content/components/second-thoughts";
 import { slideToPay } from "@/content/components/slide-to-pay";
@@ -53,6 +54,7 @@ export const components: ComponentEntry[] = [
   ticketPunchCode,
   secondThoughts,
   tapeRange,
+  kettleLoader,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

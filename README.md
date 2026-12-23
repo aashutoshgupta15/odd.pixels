@@ -19,6 +19,7 @@
 | [Ticket punch code](components/ui/ticket-punch-code.tsx) | An input for one-time codes. A press punches each digit out of a paper ticket. The right code tears off the stub, and a wrong one jams the press.                                 |
 | [Second thoughts](components/ui/second-thoughts.tsx)     | A list where delete can be undone. A deleted note crumples into a ball and rolls from note to note towards a bin. Undo it, or catch it, before it drops in.                       |
 | [Tape range](components/ui/tape-range.tsx)               | A price or size filter made from a tailor’s tape. Roll the ends in to narrow the range, slide the middle to move it, or type on the tags. Every button on the cloth is a product. |
+| [Kettle loader](components/ui/kettle-loader.tsx)         | A loader for things worth waiting for. The steam writes the real percentage, and at 100 the kettle whistles and pours a glass of chai. It has sound, too.                         |
 
 More will follow, one at a time.
 

@@ -108,6 +108,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "kettle-loader",
+      "type": "registry:ui",
+      "title": "Kettle loader",
+      "author": "Aashutosh Gupta",
+      "description": "A loader for things worth waiting for. The steam writes the real percentage, and at 100 the kettle whistles and pours a glass of chai. It has sound, too.",
+      "files": [
+        {
+          "path": "components/ui/kettle-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

@@ -3,6 +3,7 @@ import type { Play } from "@/lib/hand";
 import type { Values } from "@/lib/usage";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
+import { KettleLoaderDemo, playKettleLoader } from "./kettle-loader";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
@@ -14,7 +15,7 @@ export interface DemoProps {
   values: Values;
   /** Stops demos that move by themselves. The others only move when they are used. */
   paused?: boolean;
-  /** On a card the demo plays by itself, so it mustn't touch the visitor's clipboard. */
+  /** On a card the demo plays by itself, so it mustn't touch the visitor's clipboard or make a sound. */
   pretend?: boolean;
 }
 
@@ -28,6 +29,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "ticket-punch-code": TicketPunchCodeDemo,
   "second-thoughts": SecondThoughtsDemo,
   "tape-range": TapeRangeDemo,
+  "kettle-loader": KettleLoaderDemo,
 };
 
 /** How each demo plays by itself on its card, by slug. */
@@ -40,6 +42,7 @@ export const plays: Record<string, Play> = {
   "ticket-punch-code": playTicketPunchCode,
   "second-thoughts": playSecondThoughts,
   "tape-range": playTapeRange,
+  "kettle-loader": playKettleLoader,
 };
 
 export function Demo({ slug, ...props }: DemoProps & { slug: string }) {
