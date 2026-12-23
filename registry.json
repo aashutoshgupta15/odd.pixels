@@ -71,21 +71,6 @@
       ]
     },
     {
-      "name": "mailroom-upload",
-      "type": "registry:ui",
-      "title": "Mailroom upload",
-      "author": "Aashutosh Gupta",
-      "description": "A file upload in 3D. Your file is wrapped in brown paper, weighed, stamped and carried to a letterbox, and it comes back if something goes wrong.",
-      "dependencies": ["three"],
-      "devDependencies": ["@types/three"],
-      "files": [
-        {
-          "path": "components/ui/mailroom-upload.tsx",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
       "name": "ticket-punch-code",
       "type": "registry:ui",
       "title": "Ticket punch code",

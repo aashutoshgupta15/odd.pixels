@@ -35,8 +35,12 @@
       "title": "Lost map 404",
       "author": "Aashutosh Gupta",
       "description": "A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening.",
-      "dependencies": ["three"],
-      "devDependencies": ["@types/three"],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
       "files": [
         {
           "path": "components/ui/lost-map-404.tsx",
@@ -66,21 +70,6 @@
       "files": [
         {
           "path": "components/ui/slide-to-pay.tsx",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
-      "name": "mailroom-upload",
-      "type": "registry:ui",
-      "title": "Mailroom upload",
-      "author": "Aashutosh Gupta",
-      "description": "A file upload in 3D. Your file is wrapped in brown paper, weighed, stamped and carried to a letterbox, and it comes back if something goes wrong.",
-      "dependencies": ["three"],
-      "devDependencies": ["@types/three"],
-      "files": [
-        {
-          "path": "components/ui/mailroom-upload.tsx",
           "type": "registry:ui"
         }
       ]

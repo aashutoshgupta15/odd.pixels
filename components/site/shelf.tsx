@@ -59,7 +59,7 @@ export function Shelf() {
             ref={search}
             id="search"
             type="search"
-            placeholder="Try button, upload or payment"
+            placeholder="Try button, payment or code"
             autoComplete="off"
             spellCheck={false}
             value={typed}

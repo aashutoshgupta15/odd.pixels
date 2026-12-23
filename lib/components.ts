@@ -1,7 +1,6 @@
 import { copycatButton } from "@/content/components/copycat-button";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { lostMap404 } from "@/content/components/lost-map-404";
-import { mailroomUpload } from "@/content/components/mailroom-upload";
 import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
@@ -49,7 +48,6 @@ export const components: ComponentEntry[] = [
   lostMap404,
   copycatButton,
   slideToPay,
-  mailroomUpload,
   ticketPunchCode,
 ];
 

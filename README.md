@@ -16,7 +16,6 @@
 | [Lost map 404](components/ui/lost-map-404.tsx)           | A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening.          |
 | [Copycat button](components/ui/copycat-button.tsx)       | A copy button with a cat on it. Press it and the cat reaches over, grabs a copy of your text and holds it up to show you.                         |
 | [Slide to pay](components/ui/slide-to-pay.tsx)           | A payment slider with a coin in a paper bill. Punch the coin out, slide it into the slot, and a receipt prints when the payment goes through.     |
-| [Mailroom upload](components/ui/mailroom-upload.tsx)     | A file upload in 3D. Your file is wrapped in brown paper, weighed, stamped and carried to a letterbox, and it comes back if something goes wrong. |
 | [Ticket punch code](components/ui/ticket-punch-code.tsx) | An input for one-time codes. A press punches each digit out of a paper ticket. The right code tears off the stub, and a wrong one jams the press. |
 
 More will follow, one at a time.

@@ -169,9 +169,7 @@
   overflow: hidden;
 }
 /* the first page shows only the scene, without its words and buttons */
-.screen
-  :is([data-slot="lost-map-404"], [data-slot="mailroom-upload"], [data-slot="ticket-punch-code"])
-  > :not([data-scene]) {
+.screen :is([data-slot="lost-map-404"], [data-slot="ticket-punch-code"]) > :not([data-scene]) {
   display: none !important;
 }
 .cursor {
