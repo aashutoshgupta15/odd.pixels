@@ -139,6 +139,10 @@
   position: relative;
   overflow: hidden;
 }
+/* the first page shows only the map, without its words and buttons */
+.screen [data-slot="lost-map-404"] > :not([data-scene]) {
+  display: none !important;
+}
 .cursor {
   position: absolute;
   left: 0;
@@ -168,22 +172,22 @@
   fill: var(--orange);
   transition: transform 0.2s;
 }
-.showcase a {
+.showcase h3 a {
   text-decoration: none;
 }
-.showcase a::after {
+.showcase h3 a::after {
   content: "";
   position: absolute;
   inset: 0;
 }
-.showcase a:focus-visible {
+.showcase h3 a:focus-visible {
   outline: 0;
 }
-.showcase a:focus-visible::after {
+.showcase h3 a:focus-visible::after {
   outline: 2px solid var(--orange);
   outline-offset: 8px;
 }
-.showcase:hover a {
+.showcase:hover h3 a {
   text-decoration: underline;
 }
 .showcase:hover h3 svg {

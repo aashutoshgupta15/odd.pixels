@@ -10,7 +10,7 @@
   // Copyright (c) 2026 Your Name. MIT License: https://opensource.org/license/mit
   ```
 
-- Put the behaviour in a plain `mountGlowBadge(element, options)` function that returns a cleanup function. Then write the line `/* React */`, and the React component under it. Everything above that line becomes the HTML version, so it can't import anything or use React.
+- Put the behaviour in a plain `mountGlowBadge(element, options)` function that returns a cleanup function. Then write the line `/* React */`, and the React component under it. Everything above that line becomes the HTML version, so it can't use React, and a package it needs is loaded with `await import()` when the component comes into view.
 - Accept `className` and `style`, and put `data-slot="glow-badge"` on the root element.
 - Add a package only when the component truly needs it.
 - Stop every timer, animation frame and listener in the cleanup function.

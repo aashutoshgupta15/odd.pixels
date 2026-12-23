@@ -47,7 +47,12 @@ export function Showcase({
   return (
     <li className="showcase">
       <div className="screen" ref={box} inert>
-        <Demo key={`${round}-${take}`} slug={entry.slug} values={defaultValues(entry)} />
+        <Demo
+          key={`${round}-${take}`}
+          slug={entry.slug}
+          values={defaultValues(entry)}
+          paused={!playing}
+        />
         <span className="cursor" ref={cursor} hidden={!playing}>
           <svg viewBox="0 0 9 13" shapeRendering="crispEdges">
             <path d="M0 0h1v1h-1zM0 1h2v1h-2zM0 2h1v1h-1zM2 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1zM0 7h1v1h-1zM7 7h1v1h-1zM0 8h1v1h-1zM4 8h5v1h-5zM0 9h1v1h-1zM2 9h1v1h-1zM4 9h1v1h-1zM0 10h2v1h-2zM3 10h1v1h-1zM5 10h1v1h-1zM0 11h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM4 12h2v1h-2z" />

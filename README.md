@@ -9,10 +9,11 @@
 
 ## Components
 
-| Component                                              | What it is                                                                                                             |
-| ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| [Spotlight card](components/ui/spotlight-card.tsx)     | Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully.             |
-| [Hold to scribble](components/ui/hold-to-scribble.tsx) | A delete button drawn by a pencil. Hold it and the pencil scribbles it out, then turns round and rubs it off the page. |
+| Component                                              | What it is                                                                                                                               |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| [Spotlight card](components/ui/spotlight-card.tsx)     | Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully.                               |
+| [Hold to scribble](components/ui/hold-to-scribble.tsx) | A delete button drawn by a pencil. Hold it and the pencil scribbles it out, then turns round and rubs it off the page.                   |
+| [Lost map 404](components/ui/lost-map-404.tsx)         | A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening. |
 
 More will follow, one at a time.
 

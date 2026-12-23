@@ -28,6 +28,21 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "lost-map-404",
+      "type": "registry:ui",
+      "title": "Lost map 404",
+      "author": "Aashutosh Gupta",
+      "description": "A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/lost-map-404.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

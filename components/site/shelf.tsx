@@ -18,7 +18,7 @@ export function Shelf() {
     <section className="shelf" id="components">
       <div className="wrap">
         <div className="head">
-          <h2>The first two are ready</h2>
+          <h2>The first three are ready</h2>
           <div>
             <p>
               Watch them work here, then open one to try it yourself and copy the code. More will

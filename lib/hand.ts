@@ -3,11 +3,13 @@
 /** Everything a demo can ask the hand to do. Places are fractions of the demo's box. */
 export interface Hand {
   move: (x: number, y: number, ms: number) => Promise<void>;
+  /** Clicks a button inside the demo without going there, for one that isn't on show. */
+  tap: (selector: string) => void;
   /** Presses for this long, then lets go. */
   press: (ms: number) => Promise<void>;
   wait: (ms: number) => Promise<void>;
   /** Waits for the component to be ready. */
-  until: (ready: (button: HTMLButtonElement) => boolean) => Promise<void>;
+  until: (ready: (component: HTMLElement) => boolean) => Promise<void>;
 }
 
 /** One round of a demo. It is repeated for as long as people are looking. */
@@ -15,7 +17,7 @@ export type Play = (hand: Hand) => Promise<void>;
 
 /** Plays a demo in `box`, moving `cursor` along. Returns a function that stops it. */
 export function playDemo(box: HTMLElement, cursor: HTMLElement, play: Play): () => void {
-  const button = box.querySelector("button")!;
+  const root = box.querySelector<HTMLElement>("[data-slot]")!;
   const at = { x: 0.9, y: 1.1 };
   let stopped = false;
   let pressed = false;
@@ -27,7 +29,7 @@ export function playDemo(box: HTMLElement, cursor: HTMLElement, play: Play): () 
   const send = (type: string) => {
     const { left, top, width, height } = box.getBoundingClientRect();
     const where = { clientX: left + at.x * width, clientY: top + at.y * height };
-    button.dispatchEvent(
+    root.dispatchEvent(
       type === "click"
         ? new MouseEvent(type, { ...where, detail: 1 })
         : new PointerEvent(type, { ...where, button: 0 }),
@@ -66,6 +68,7 @@ export function playDemo(box: HTMLElement, cursor: HTMLElement, play: Play): () 
         return t === 1;
       });
     },
+    tap: (selector) => root.querySelector<HTMLButtonElement>(selector)?.click(),
     async press(ms) {
       pressed = true;
       cursor.dataset.pressed = "";
@@ -75,7 +78,7 @@ export function playDemo(box: HTMLElement, cursor: HTMLElement, play: Play): () 
       send("click");
     },
     wait: (ms) => frames((elapsed) => elapsed >= ms),
-    until: (ready) => frames(() => ready(button)),
+    until: (ready) => frames(() => ready(root)),
   };
 
   place();
