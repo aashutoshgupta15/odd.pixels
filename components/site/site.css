@@ -1,0 +1,196 @@
+/* top bar */
+.bar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 112px;
+  color: var(--soft);
+}
+.bar a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+.bar a:hover {
+  text-decoration: underline;
+}
+
+/* opening screen */
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 100svh;
+  display: grid;
+}
+.hero .wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.stage {
+  position: relative;
+}
+.intro {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.intro h1 {
+  font-size: clamp(25px, var(--c) * 1.2, 46px);
+}
+.intro p {
+  margin-top: clamp(10px, var(--c) * 0.5, 18px);
+  font-size: clamp(14px, var(--c) * 0.5, 16px);
+  line-height: 1.5;
+  max-width: 36ch;
+  color: var(--soft);
+}
+.odd {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  touch-action: none;
+  cursor: grab;
+  z-index: 2;
+  outline-offset: 0;
+}
+.odd:active {
+  cursor: grabbing;
+}
+.odd i {
+  display: block;
+  background: var(--orange);
+}
+.soon {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 32px;
+  flex-wrap: wrap;
+  padding-block: clamp(40px, 5vw, 56px) 48px;
+}
+.soon p {
+  color: var(--soft);
+}
+.soon strong {
+  font: 500 clamp(28px, 3vw, 42px)/1.05 var(--display);
+  letter-spacing: -0.025em;
+}
+
+/* released components */
+.shelf {
+  padding-block: clamp(96px, 16vw, 240px);
+}
+.head {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 16px 24px;
+  align-items: end;
+  margin-bottom: clamp(56px, 9vw, 136px);
+}
+.head p {
+  color: var(--soft);
+  max-width: 46ch;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(72px, 9vw, 136px) clamp(32px, 6vw, 96px);
+}
+.grid li {
+  grid-column: span 6;
+}
+.grid li:first-child {
+  grid-column: 1 / -1;
+}
+.grid h3 {
+  font-size: 20px;
+  margin-top: 24px;
+  letter-spacing: -0.01em;
+}
+.grid h3 + p {
+  margin-top: 4px;
+  color: var(--soft);
+}
+.get {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 8px;
+  color: var(--orange);
+}
+.get:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* a live component, on either page */
+.demo {
+  height: clamp(280px, 30vw, 400px);
+  font: 500 clamp(26px, 3vw, 40px)/1.1 var(--display);
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.grid li:first-child .demo,
+.detail .demo {
+  height: clamp(340px, 42vw, 560px);
+}
+.demo small {
+  font-size: 24px;
+}
+
+.lost {
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 20px;
+}
+.lost p {
+  color: var(--soft);
+}
+
+@media (max-width: 900px) {
+  .intro {
+    position: static;
+    padding-top: 48px;
+  }
+  .intro h1 {
+    font-size: 34px;
+  }
+  .intro p {
+    font-size: 16px;
+  }
+  .stage {
+    height: auto !important;
+  }
+}
+@media (max-width: 760px) {
+  .head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .grid {
+    column-gap: 0;
+  }
+  .grid li:nth-child(n) {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 480px) {
+  .bar > span {
+    max-width: 22ch;
+  }
+}

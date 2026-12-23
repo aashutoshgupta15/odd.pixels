@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "oddpixels",
+  "homepage": "https://github.com/aashutoshgupta15/odd.pixels",
+  "items": [
+    {
+      "name": "spotlight-card",
+      "type": "registry:ui",
+      "title": "Spotlight card",
+      "author": "Aashutosh Gupta",
+      "description": "Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully.",
+      "files": [
+        {
+          "path": "components/ui/spotlight-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}

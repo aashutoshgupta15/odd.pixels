@@ -1,0 +1,70 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import { mountHeroWord } from "@/lib/hero-word";
+import { site } from "@/lib/site";
+
+export function Hero() {
+  const hero = useRef<HTMLElement>(null);
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const column = useRef<HTMLDivElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
+  const letters = useRef<HTMLDivElement>(null);
+  const intro = useRef<HTMLDivElement>(null);
+  const odd = useRef<HTMLButtonElement>(null);
+  const say = useRef<HTMLParagraphElement>(null);
+
+  useEffect(
+    () =>
+      mountHeroWord({
+        hero: hero.current!,
+        canvas: canvas.current!,
+        column: column.current!,
+        stage: stage.current!,
+        letters: letters.current!,
+        intro: intro.current!,
+        odd: odd.current!,
+        say: say.current!,
+      }),
+    [],
+  );
+
+  return (
+    <section className="hero" ref={hero}>
+      <canvas
+        ref={canvas}
+        role="img"
+        aria-label="Oddpixels, spelled in large square pixels with one missing"
+      />
+      <div className="wrap" ref={column}>
+        <header className="bar">
+          <span>Interfaces, interactions &amp; other experiments</span>
+          <a href="#components">Components</a>
+        </header>
+        <div className="stage" ref={stage}>
+          <div ref={letters} />
+          <button
+            className="odd"
+            ref={odd}
+            type="button"
+            aria-label="Loose pixel. Use the arrow keys to move it into the gap."
+          >
+            <i />
+          </button>
+          <div className="intro" ref={intro}>
+            <h1>A little different. By&nbsp;design.</h1>
+            <p>
+              Original interface components and experiments by {site.author}. Free and open source.
+            </p>
+          </div>
+        </div>
+        <div className="soon">
+          <strong>Coming soon</strong>
+          <p ref={say} aria-live="polite">
+            One pixel is out of place. Drag it home.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,15 @@
+name: Component idea
+description: Suggest a component or an improvement
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Original ideas only, please. Say so if something inspired it.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Where would you use it?

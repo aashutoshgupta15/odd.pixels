@@ -1,0 +1,38 @@
+{
+  "name": "oddpixels",
+  "version": "0.1.0",
+  "description": "Original interface components by Aashutosh Gupta. Free and open source.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "registry:build": "shadcn build",
+    "registry:check": "tsx scripts/check-registry.ts",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run registry:check && npm run build"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "shadcn": "^4.24.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
