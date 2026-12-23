@@ -84,6 +84,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "ticket-punch-code",
+      "type": "registry:ui",
+      "title": "Ticket punch code",
+      "author": "Aashutosh Gupta",
+      "description": "An input for one-time codes. A press punches each digit out of a paper ticket. The right code tears off the stub, and a wrong one jams the press.",
+      "files": [
+        {
+          "path": "components/ui/ticket-punch-code.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

@@ -9,6 +9,8 @@ export interface Hand {
   press: (ms: number) => Promise<void>;
   /** Moves while pressing, holds on for a moment, then lets go. */
   drag: (x: number, y: number, ms: number) => Promise<void>;
+  /** Types into the demo's input, this many milliseconds a letter. It never takes the focus. */
+  type: (text: string, ms: number) => Promise<void>;
   wait: (ms: number) => Promise<void>;
   /** Waits for the component to be ready. */
   until: (ready: (component: HTMLElement) => boolean) => Promise<void>;
@@ -87,6 +89,15 @@ export function playDemo(box: HTMLElement, cursor: HTMLElement, play: Play): () 
       await hand.move(x, y, ms);
       await hand.wait(200);
       release();
+    },
+    async type(text, ms) {
+      const input = root.querySelector("input")!;
+      input.dispatchEvent(new FocusEvent("focus"));
+      for (const letter of text) {
+        input.value += letter;
+        input.dispatchEvent(new InputEvent("input", { bubbles: true }));
+        await hand.wait(ms);
+      }
     },
     wait: (ms) => frames((elapsed) => elapsed >= ms),
     until: (ready) => frames(() => ready(root)),
