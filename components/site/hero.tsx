@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { mountHeroWord } from "@/lib/hero-word";
-import { site } from "@/lib/site";
+import { repoUrl, site } from "@/lib/site";
 
 export function Hero() {
   const hero = useRef<HTMLElement>(null);
@@ -39,7 +39,10 @@ export function Hero() {
       <div className="wrap" ref={column}>
         <header className="bar">
           <span>Interfaces, interactions &amp; other experiments</span>
-          <a href="#components">Components</a>
+          <nav aria-label="Main">
+            <a href="#components">Components</a>
+            <a href={repoUrl}>GitHub</a>
+          </nav>
         </header>
         <div className="stage" ref={stage}>
           <div ref={letters} />
@@ -59,7 +62,7 @@ export function Hero() {
           </div>
         </div>
         <div className="soon">
-          <strong>Coming soon</strong>
+          <strong>First component out now</strong>
           <p ref={say} aria-live="polite">
             One pixel is out of place. Drag it home.
           </p>

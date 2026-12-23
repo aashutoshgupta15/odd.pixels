@@ -7,4 +7,6 @@ export const site = {
   repo: "aashutoshgupta15/odd.pixels",
 };
 
+export const repoUrl = `https://github.com/${site.repo}`;
+
 export const installCommand = (slug: string) => `npx shadcn@latest add ${site.repo}/${slug}`;

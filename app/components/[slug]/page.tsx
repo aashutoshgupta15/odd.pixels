@@ -7,6 +7,7 @@ import { PixelTitle } from "@/components/docs/pixel-title";
 import { Reference } from "@/components/docs/reference";
 import { Workbench } from "@/components/docs/workbench";
 import { components, getComponent } from "@/lib/components";
+import { repoUrl } from "@/lib/site";
 import { getSource } from "@/lib/source";
 import "@/components/docs/docs.css";
 
@@ -38,7 +39,7 @@ export default async function ComponentPage({ params }: Props) {
     <main className="detail wrap">
       <header className="bar">
         <Link href="/#components">Back to Oddpixels</Link>
-        <span>Free under the MIT licence</span>
+        <a href={repoUrl}>GitHub</a>
       </header>
       <PixelTitle>{entry.name}</PixelTitle>
       <p className="lead">{entry.description}</p>
@@ -47,8 +48,8 @@ export default async function ComponentPage({ params }: Props) {
       <section>
         <h2>Use it anywhere</h2>
         <p className="lead">
-          Personal or paid work, as it is or changed. Keep the copyright line at the top of the
-          code.
+          Free under the MIT licence, for personal or paid work, as it is or changed. Keep the
+          copyright line at the top of the code.
         </p>
         <details>
           <summary>Read the MIT licence</summary>
