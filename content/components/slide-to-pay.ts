@@ -13,6 +13,19 @@ export const slideToPay: ComponentEntry = {
     "A payment slider with a coin in a paper bill. Punch the coin out, slide it into the slot, and a receipt prints when the payment goes through.",
   teaser: "Punch the coin out of the bill, slide it in, and get a receipt.",
   keywords: "button payment checkout swipe confirm money buy shop range",
+  kind: "swipe to pay button",
+  group: "shops",
+  about:
+    "A slide-to-confirm control for the last step of a checkout. People drag a coin across to pay, so a stray tap can’t do it, and a receipt shows that the payment went through.",
+  fits: [
+    { where: "Checkout pages", how: "Use it in place of the last “Pay now” button." },
+    { where: "Food, taxi and delivery apps", how: "Confirm an order with one thumb." },
+    { where: "Wallet and money apps", how: "Confirm a transfer or a bill before the money moves." },
+    {
+      where: "Tips and donations",
+      how: "Make giving a small amount feel like dropping in a coin.",
+    },
+  ],
   controls: [
     { key: "amount", label: "Amount", type: "text", value: AMOUNT, maxLength: 12 },
     { key: "label", label: "Words on the track", type: "text", value: LABEL, maxLength: 18 },

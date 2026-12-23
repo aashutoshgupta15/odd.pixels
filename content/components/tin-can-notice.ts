@@ -11,6 +11,22 @@ export const tinCanNotice: ComponentEntry = {
   teaser: "The string between two tin cans writes “offline”, then snaps tight.",
   keywords:
     "offline online connection network internet lost reconnect retry toast banner alert status sync wifi",
+  kind: "offline notification",
+  group: "waiting",
+  about:
+    "A “no internet connection” message for web apps. It appears when the connection drops, says how many changes are waiting to be saved, and leaves once everything has been sent.",
+  fits: [
+    { where: "Chat and messaging apps", how: "Tell people their messages will go out later." },
+    {
+      where: "Notes and document editors",
+      how: "Say that the work is safe while there’s no connection.",
+    },
+    {
+      where: "Apps used on the move",
+      how: "Cover trains, lifts and weak signal in travel or delivery apps.",
+    },
+    { where: "Forms and field work", how: "Show how many entries are still waiting to be sent." },
+  ],
   controls: [
     {
       key: "pending",

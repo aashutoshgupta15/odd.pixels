@@ -18,6 +18,25 @@ export const secondThoughts: ComponentEntry = {
     "A list where delete can be undone. A deleted note crumples into a ball and rolls from note to note towards a bin. Undo it, or catch it, before it drops in.",
   teaser: "Deleted notes roll towards the bin. Catch one to get it back.",
   keywords: "undo delete remove list todo tasks notes trash bin toast restore",
+  kind: "undo delete list",
+  group: "lists",
+  about:
+    "A list with a delete button on every row and time to undo. The item isn’t gone at once: people see it on its way to the bin and can bring it back, so you don’t need a window that asks them to confirm.",
+  fits: [
+    { where: "To-do and note apps", how: "Let people clear a task and change their mind." },
+    {
+      where: "Inboxes and messages",
+      how: "Delete a message now, with a few seconds to get it back.",
+    },
+    {
+      where: "Shopping lists and carts",
+      how: "Take an item out, and put it back if that was a mistake.",
+    },
+    {
+      where: "File and photo managers",
+      how: "Show what’s about to be removed before it really is.",
+    },
+  ],
   controls: [
     {
       key: "seconds",

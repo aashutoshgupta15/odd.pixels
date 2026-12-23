@@ -11,6 +11,16 @@ export const kettleLoader: ComponentEntry = {
   teaser: "Steam writes the percentage. At 100 it whistles and pours the chai.",
   keywords:
     "loading progress bar percentage spinner upload export wait preloader kettle tea chai steam sound audio",
+  kind: "loading animation with a percentage",
+  group: "waiting",
+  about:
+    "A progress indicator for waits that take a while. It shows how far along the work is, tells people when it’s ready, and can also run without a number when you don’t know how long it will take.",
+  fits: [
+    { where: "File and photo uploads", how: "Show the real progress while people wait." },
+    { where: "Exports and reports", how: "Keep someone company while a big file is made." },
+    { where: "Food, café and recipe apps", how: "The kettle and the chai fit the subject." },
+    { where: "AI and video tools", how: "Fill the wait while something is being made." },
+  ],
   controls: [
     { key: "label", label: "Words under it", type: "text", value: LABEL, maxLength: 32 },
     {

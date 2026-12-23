@@ -12,8 +12,12 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 const hand = Shantell_Sans({ subsets: ["latin"], variable: "--font-hand", preload: false });
 
 export const metadata: Metadata = {
-  title: { default: site.name, template: `%s | ${site.name}` },
+  metadataBase: new URL(site.url),
+  title: { default: site.title, template: `%s | ${site.name}` },
   description: site.description,
+  authors: [{ name: site.author, url: site.linkedin }],
+  openGraph: { siteName: site.name, type: "website", locale: "en" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

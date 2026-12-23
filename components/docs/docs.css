@@ -18,6 +18,21 @@
   font-size: clamp(28px, 2.8vw, 40px);
   margin-top: clamp(136px, 15vw, 232px);
 }
+.detail h1 .spoken,
+.index h1 .spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.kind {
+  margin-top: 36px;
+  font: 500 22px/1.3 var(--display);
+}
+.kind + .lead {
+  margin-top: 12px;
+}
 .lead {
   margin-top: 36px;
   max-width: 52ch;
@@ -134,6 +149,25 @@ pre .string {
   color: var(--peach);
 }
 
+/* where it fits, and what people are making */
+.uses {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(40px, 8vw, 136px);
+}
+.uses dt {
+  font: 500 18px/1.4 var(--display);
+}
+.index h2 {
+  margin-top: clamp(136px, 15vw, 232px);
+}
+.uses a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+}
+
 /* reference */
 .about {
   display: grid;
@@ -200,7 +234,8 @@ details pre {
 }
 
 @media (max-width: 760px) {
-  .about {
+  .about,
+  .uses {
     grid-template-columns: minmax(0, 1fr);
   }
   .controls label,

@@ -11,6 +11,25 @@ export const holdToScribble: ComponentEntry = {
     "A delete button drawn by a pencil. Hold it and the pencil scribbles it out, then turns round and rubs it off the page.",
   teaser: "A pencil draws this delete button. Hold it down, and it gets rubbed out.",
   keywords: "button hold press confirm remove trash bin eraser",
+  kind: "hold to delete button",
+  group: "lists",
+  about:
+    "A press-and-hold button for actions people shouldn’t take by accident. It asks for a second or two of holding instead of opening an “Are you sure?” window, and letting go early cancels it.",
+  fits: [
+    { where: "Notes and to-do apps", how: "Delete a note without a pop-up in the way." },
+    {
+      where: "Account settings",
+      how: "Make people hold before they close an account or remove a device.",
+    },
+    {
+      where: "Dashboards and admin panels",
+      how: "Guard the buttons that remove a project, a file or a member.",
+    },
+    {
+      where: "Drawing, journal and children’s apps",
+      how: "The pencil and the eraser suit anything made by hand.",
+    },
+  ],
   controls: [
     { key: "label", label: "Words", type: "text", value: LABEL, maxLength: 18 },
     {

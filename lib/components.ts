@@ -10,6 +10,16 @@ import { ticketPunchCode } from "@/content/components/ticket-punch-code";
 import { tinCanNotice } from "@/content/components/tin-can-notice";
 import type { Values } from "@/lib/usage";
 
+/** What people are making when they look for a component. The components page lists them in this order. */
+export const groups = {
+  shops: "A shop or a checkout",
+  accounts: "Sign-in and accounts",
+  lists: "Notes, tasks and lists",
+  waiting: "Uploads, waiting and offline",
+  developers: "Documentation and developer tools",
+  sites: "A website or a portfolio",
+};
+
 /** A setting people can change on the component page. */
 export type Control = { key: string; label: string } & (
   | { type: "text"; value: string; maxLength: number }
@@ -34,6 +44,13 @@ export interface ComponentEntry {
   teaser: string;
   /** Other words people may search for, with spaces between them. */
   keywords: string;
+  /** The plain name people search for, written as in the middle of a sentence. */
+  kind: string;
+  group: keyof typeof groups;
+  /** What it does and when to use it, in the words people search with. */
+  about: string;
+  /** Kinds of apps and pages it suits, and what it does there. */
+  fits: { where: string; how: string }[];
   controls: Control[];
   props: Prop[];
   notes: string[];
@@ -71,13 +88,18 @@ export const featured = [
 /** The components that have every word someone typed, or the start of it. */
 export function findComponents(typed: string) {
   const words = typed.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
-  return components.filter(({ name, description, teaser, keywords }) => {
-    const text = ` ${[name, description, teaser, keywords].join(" ").toLowerCase()}`;
+  return components.filter(({ name, description, teaser, keywords, kind, fits }) => {
+    const places = fits.map((fit) => fit.where);
+    const text = ` ${[name, description, teaser, keywords, kind, ...places].join(" ").toLowerCase()}`;
     return words.every((word) => new RegExp(`[^\\p{L}\\p{N}]${word}`, "u").test(text));
   });
 }
 
 export const getComponent = (slug: string) => components.find((c) => c.slug === slug);
+
+/** Such as “Price range slider for React and HTML”. */
+export const plainName = ({ kind }: ComponentEntry) =>
+  `${kind[0].toUpperCase()}${kind.slice(1)} for React and HTML`;
 
 export const defaultValues = (entry: ComponentEntry): Values =>
   Object.fromEntries(entry.controls.map((c) => [c.key, c.value]));

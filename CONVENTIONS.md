@@ -30,5 +30,6 @@
 
 - Short, plain sentences.
 - `description` says what the component is, in one or two sentences. It is the same in `content/components` and `registry.json`.
+- `kind`, `about` and `fits` use the words people search with, such as “price range slider”. Say only what the component really does.
 - `notes` hold what someone needs to know before using it.
 - Every number matches the code.

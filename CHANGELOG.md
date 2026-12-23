@@ -18,3 +18,5 @@
 - Components play by themselves on their cards.
 - A GitHub link on every page.
 - An invitation to connect on LinkedIn.
+- Each component page says what the component is for and which apps it suits. The components page sorts them by what you’re making.
+- A site map, page details for search engines, a plain text version for AI assistants, and pictures for shared links.

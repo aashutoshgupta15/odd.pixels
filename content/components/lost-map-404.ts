@@ -14,6 +14,25 @@ export const lostMap404: ComponentEntry = {
     "A page-not-found screen in 3D. A crumpled map opens, a town stands up around a big 404, and a small car drives home through the evening.",
   teaser: "A crumpled map opens into a town, and a small car finds the way home.",
   keywords: "error not found empty town car three webgl",
+  kind: "animated 3D 404 page",
+  group: "sites",
+  about:
+    "A full-screen “page not found” design for a website, made with three.js. It turns a dead end into a small scene to play with, and keeps a clear button back to your homepage.",
+  fits: [
+    {
+      where: "Travel, map and delivery sites",
+      how: "A lost map and a drive home fit the subject.",
+    },
+    {
+      where: "Portfolios and studio sites",
+      how: "Show some craft on a page most people leave plain.",
+    },
+    {
+      where: "Online shops",
+      how: "Lead people who followed an old product link back to the shop.",
+    },
+    { where: "Next.js apps", how: "Use it as the not-found page of the whole app." },
+  ],
   controls: [
     { key: "title", label: "Title", type: "text", value: TITLE, maxLength: 40 },
     { key: "banner", label: "On the plane’s banner", type: "text", value: BANNER, maxLength: 24 },

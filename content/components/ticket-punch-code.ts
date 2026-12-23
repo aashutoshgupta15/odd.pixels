@@ -16,6 +16,19 @@ export const ticketPunchCode: ComponentEntry = {
     "An input for one-time codes. A press punches each digit out of a paper ticket. The right code tears off the stub, and a wrong one jams the press.",
   teaser: "Punch your code into a ticket. The right one tears off the stub.",
   keywords: "otp pin passcode verification verify login sign in 2fa two-factor sms auth form field",
+  kind: "OTP input",
+  group: "accounts",
+  about:
+    "A one-time password field for the step where people type the code you sent them. It takes 4 to 8 digits, accepts a pasted code, and shows clearly whether the code was right or wrong.",
+  fits: [
+    { where: "Sign-in and sign-up screens", how: "Check a code sent by text message or email." },
+    { where: "Two-factor authentication", how: "Ask for the code from an authenticator app." },
+    {
+      where: "Ticket, cinema and event apps",
+      how: "Let people in with a booking code, on a real-looking ticket.",
+    },
+    { where: "Banking and payment apps", how: "Ask for a code or PIN before something important." },
+  ],
   controls: [
     { key: "title", label: "Words on the ticket", type: "text", value: TITLE, maxLength: 24 },
     { key: "length", label: "Digits", type: "range", value: LENGTH, min: 4, max: 8, step: 1 },

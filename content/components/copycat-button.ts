@@ -11,6 +11,22 @@ export const copycatButton: ComponentEntry = {
     "A copy button with a cat on it. Press it and the cat reaches over, grabs a copy of your text and holds it up to show you.",
   teaser: "A cat grabs a copy of your text, and holds it up to show you.",
   keywords: "clipboard code snippet share animal",
+  kind: "copy to clipboard button",
+  group: "developers",
+  about:
+    "A click-to-copy button for short pieces of text, such as a code, a link or a colour. It shows the text, puts it on the clipboard, and makes it plain that the copy worked.",
+  fits: [
+    {
+      where: "Documentation and developer tools",
+      how: "Copy an install command, a key or a line of code.",
+    },
+    { where: "Colour and design tools", how: "Copy a hex code from a palette or a style guide." },
+    { where: "Shops and offers", how: "Copy a discount code before checkout." },
+    {
+      where: "Invite and share screens",
+      how: "Copy a referral code or a link to send to a friend.",
+    },
+  ],
   controls: [
     { key: "value", label: "Text to copy", type: "text", value: VALUE, maxLength: 16 },
     {

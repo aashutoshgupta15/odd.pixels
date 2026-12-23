@@ -10,6 +10,22 @@ export const spotlightCard: ComponentEntry = {
     "Two cards in one place. A light follows the pointer and shows what’s underneath, and a tap opens it fully.",
   teaser: "A light finds the card underneath, and a tap opens it.",
   keywords: "hover reveal light cursor flashlight mask",
+  kind: "hover reveal card",
+  group: "sites",
+  about:
+    "A card with a second message hidden under the first. The pointer works like a flashlight: it uncovers a circle of what’s underneath, and a click or tap reveals the rest. Use it when you want people to stop, look and find something.",
+  fits: [
+    { where: "Portfolios", how: "Show the finished work on top and the sketch under it." },
+    {
+      where: "Product and launch pages",
+      how: "Ask a question on the card, and let the light find the answer.",
+    },
+    {
+      where: "Event and invitation pages",
+      how: "Hide a date, a name or a code for people to find.",
+    },
+    { where: "Quizzes and flashcards", how: "Put the question on top and the answer underneath." },
+  ],
   controls: [
     { key: "front", label: "On top", type: "text", value: "Nothing to see here.", maxLength: 40 },
     { key: "under", label: "Underneath", type: "text", value: "Well, you looked.", maxLength: 40 },

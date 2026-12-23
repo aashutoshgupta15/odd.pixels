@@ -18,6 +18,19 @@ export const tapeRange: ComponentEntry = {
   teaser: "Filter prices with a tailor’s tape. Roll it in, slide it, let it snap back.",
   keywords:
     "range slider price filter size min max minimum maximum dual double two handles histogram shop store products measure tailor form input",
+  kind: "price range slider",
+  group: "shops",
+  about:
+    "A range slider with two handles, for choosing a lowest and a highest value. Buttons on the cloth work like a small histogram: they show where the products are, and the count changes as the range does.",
+  fits: [
+    { where: "Online shops", how: "Filter products by lowest and highest price." },
+    {
+      where: "Fashion and tailoring sites",
+      how: "Filter by size, length or waist, on a tape that fits the subject.",
+    },
+    { where: "Travel and property search", how: "Set a budget for a room, a flight or a rent." },
+    { where: "Dashboards and reports", how: "Pick the part of a set of numbers to look at." },
+  ],
   controls: [
     { key: "label", label: "Label", type: "text", value: LABEL, maxLength: 24 },
     {

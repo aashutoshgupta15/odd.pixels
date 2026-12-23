@@ -5,9 +5,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PixelTitle } from "@/components/docs/pixel-title";
 import { Reference } from "@/components/docs/reference";
+import { Uses } from "@/components/docs/uses";
 import { Workbench } from "@/components/docs/workbench";
-import { components, getComponent } from "@/lib/components";
-import { repoUrl } from "@/lib/site";
+import { StructuredData } from "@/components/site/structured-data";
+import { components, getComponent, plainName } from "@/lib/components";
+import { repoUrl, site } from "@/lib/site";
 import { getSource } from "@/lib/source";
 import "@/components/docs/docs.css";
 
@@ -22,7 +24,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const entry = getComponent((await params).slug);
-  return entry ? { title: entry.name, description: entry.description } : {};
+  if (!entry) return {};
+  return {
+    title: `${entry.name}: ${entry.kind} for React and HTML`,
+    description: entry.description,
+    alternates: { canonical: `/components/${entry.slug}` },
+  };
 }
 
 export default async function ComponentPage({ params }: Props) {
@@ -37,13 +44,30 @@ export default async function ComponentPage({ params }: Props) {
 
   return (
     <main className="detail wrap">
+      <StructuredData
+        data={{
+          "@type": "SoftwareSourceCode",
+          name: entry.name,
+          alternateName: plainName(entry),
+          description: `${entry.description} ${entry.about}`,
+          url: `${site.url}/components/${entry.slug}`,
+          codeRepository: `${repoUrl}/blob/main/components/ui/${entry.slug}.tsx`,
+          programmingLanguage: ["TypeScript", "JavaScript", "HTML"],
+          runtimePlatform: "React",
+          license: "https://opensource.org/license/mit",
+          isAccessibleForFree: true,
+          author: { "@type": "Person", name: site.author, sameAs: [site.linkedin] },
+        }}
+      />
       <header className="bar">
         <Link href="/components">All components</Link>
         <a href={repoUrl}>GitHub</a>
       </header>
       <PixelTitle>{entry.name}</PixelTitle>
+      <p className="kind">{plainName(entry)}</p>
       <p className="lead">{entry.description}</p>
       <Workbench slug={entry.slug} source={source} />
+      <Uses entry={entry} />
       <Reference entry={entry} />
       <section>
         <h2>Use it anywhere</h2>
