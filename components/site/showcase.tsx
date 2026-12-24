@@ -39,6 +39,18 @@ export function Showcase({
     return () => observer.disconnect();
   }, []);
 
+  // The size of the card, as plain numbers. Demos taller than a card use them to shrink, because
+  // Safari can't work out that scale in CSS.
+  useEffect(() => {
+    const card = box.current!;
+    const observer = new ResizeObserver(() => {
+      card.style.setProperty("--wide", String(card.clientWidth));
+      card.style.setProperty("--tall", String(card.clientHeight));
+    });
+    observer.observe(card);
+    return () => observer.disconnect();
+  }, []);
+
   const playing = seen && !paused;
   useEffect(() => {
     if (playing) return playDemo(box.current!, cursor.current!, plays[entry.slug]);

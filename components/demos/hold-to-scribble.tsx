@@ -1,15 +1,17 @@
 import { HoldToScribble } from "@/components/ui/hold-to-scribble";
+import type { DemoProps } from "@/components/demos";
 import type { Play } from "@/lib/hand";
-import type { Values } from "@/lib/usage";
 
-export function HoldToScribbleDemo({ values }: { values: Values }) {
+export function HoldToScribbleDemo({ values, pretend }: DemoProps) {
+  const size = "clamp(26px, 3vw, 36px)";
   return (
     <div className="paper">
       <HoldToScribble
         label={String(values.label)}
         duration={Number(values.duration)}
         resetAfter={3600}
-        style={{ fontSize: "clamp(26px, 3vw, 36px)" }}
+        // on a card it leaves room at both sides
+        style={{ fontSize: pretend ? `min(${size}, var(--wide) * 0.085px)` : size }}
       />
     </div>
   );

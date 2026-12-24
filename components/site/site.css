@@ -247,6 +247,9 @@
   position: relative;
 }
 .screen {
+  /* measured again in the browser */
+  --wide: 480;
+  --tall: 360;
   position: relative;
   overflow: hidden;
 }
@@ -350,19 +353,18 @@
   min-height: 604px;
   padding-top: 64px;
 }
-/* on a card the whole list is shown smaller, to fit the card */
+/* on a card the whole list is shown smaller, to fit the card. The card measures itself in pixels */
 .demo .desk.small {
   display: block;
   min-height: 0;
   padding: 0;
-  container-type: size;
 }
 .desk.small > * {
-  --scale: tan(atan2(100cqh, 490px));
+  --scale: calc(var(--tall) / 490);
   top: calc(46px * var(--scale));
   left: 50%;
   translate: -50% 0;
-  max-width: calc(100cqw / var(--scale)) !important;
+  max-width: calc(var(--wide) * 1px / var(--scale)) !important;
   transform: scale(var(--scale));
   transform-origin: 50% 0;
 }
@@ -381,29 +383,29 @@
   padding-block: clamp(32px, 6vw, 88px);
 }
 .desk.small > [data-slot="tape-range"] {
-  --scale: tan(atan2(100cqh, 500px));
+  --scale: calc(var(--tall) / 500);
   top: calc(43px * var(--scale));
-  max-width: calc(100cqw / var(--scale) - 48px) !important;
+  max-width: calc(var(--wide) * 1px / var(--scale) - 48px) !important;
 }
 
 .desk.small > [data-slot="fishing-search"] {
-  --scale: tan(atan2(100cqh, 604px));
+  --scale: calc(var(--tall) / 604);
   top: calc(20px * var(--scale));
 }
 
 .desk.small > [data-slot="commit-skyline"] {
-  --scale: tan(atan2(100cqh, 700px));
+  --scale: calc(var(--tall) / 700);
   top: calc(18px * var(--scale));
 }
 
 .desk.small > [data-slot="commit-vinyl"] {
-  --scale: tan(atan2(100cqh, 650px));
+  --scale: calc(var(--tall) / 650);
   top: calc(48px * var(--scale));
 }
 
 .desk.small > [data-slot="kettle-loader"] {
   position: relative;
-  --scale: tan(atan2(100cqh, 580px));
+  --scale: calc(var(--tall) / 580);
   top: calc(20px * var(--scale));
 }
 /* the notice comes and goes, so its place is kept */
