@@ -1,3 +1,4 @@
+import { commitVinyl } from "@/content/components/commit-vinyl";
 import { copycatButton } from "@/content/components/copycat-button";
 import { fishingSearch } from "@/content/components/fishing-search";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
@@ -76,6 +77,7 @@ export const components: ComponentEntry[] = [
   kettleLoader,
   tinCanNotice,
   fishingSearch,
+  commitVinyl,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

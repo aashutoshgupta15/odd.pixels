@@ -147,6 +147,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "commit-vinyl",
+      "type": "registry:ui",
+      "title": "Commit vinyl",
+      "author": "Aashutosh Gupta",
+      "description": "A year of contributions, pressed into a record that plays. One turn is a week, the months are the tracks, and every busy day is a note. Scratch it by hand, or play it to the end to see it turn gold.",
+      "files": [
+        {
+          "path": "components/ui/commit-vinyl.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

@@ -373,7 +373,8 @@
     [data-slot="tape-range"],
     [data-slot="kettle-loader"],
     [data-slot="tin-can-notice"],
-    [data-slot="fishing-search"]
+    [data-slot="fishing-search"],
+    [data-slot="commit-vinyl"]
   ) {
   min-height: 0;
   padding-block: clamp(32px, 6vw, 88px);
@@ -387,6 +388,11 @@
 .desk.small > [data-slot="fishing-search"] {
   --scale: tan(atan2(100cqh, 604px));
   top: calc(20px * var(--scale));
+}
+
+.desk.small > [data-slot="commit-vinyl"] {
+  --scale: tan(atan2(100cqh, 650px));
+  top: calc(48px * var(--scale));
 }
 
 .desk.small > [data-slot="kettle-loader"] {

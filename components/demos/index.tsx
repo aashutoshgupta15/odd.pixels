@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 import type { Play } from "@/lib/hand";
 import type { Values } from "@/lib/usage";
+import { CommitVinylDemo, playCommitVinyl } from "./commit-vinyl";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
 import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
@@ -34,6 +35,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "kettle-loader": KettleLoaderDemo,
   "tin-can-notice": TinCanNoticeDemo,
   "fishing-search": FishingSearchDemo,
+  "commit-vinyl": CommitVinylDemo,
 };
 
 /** How each demo plays by itself on its card, by slug. */
@@ -49,6 +51,7 @@ export const plays: Record<string, Play> = {
   "kettle-loader": playKettleLoader,
   "tin-can-notice": playTinCanNotice,
   "fishing-search": playFishingSearch,
+  "commit-vinyl": playCommitVinyl,
 };
 
 export function Demo({ slug, ...props }: DemoProps & { slug: string }) {
