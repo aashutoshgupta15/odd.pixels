@@ -186,6 +186,45 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "commit-receipt",
+      "type": "registry:ui",
+      "title": "Commit receipt",
+      "author": "Aashutosh Gupta",
+      "description": "A till that prints a receipt for your commits, line by line, and stops to think before the total. Pull the paper to tear it off, watch it get stamped, then save it as a picture.",
+      "files": [
+        {
+          "path": "components/ui/commit-receipt.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "commit-metro",
+      "type": "registry:ui",
+      "title": "Commit metro",
+      "author": "Aashutosh Gupta",
+      "description": "The history of a repository as a metro map with a train on it. Branches are lines, commits are stations and merges are interchanges. Ride along, or call the train to any commit.",
+      "files": [
+        {
+          "path": "components/ui/commit-metro.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "commit-rangoli",
+      "type": "registry:ui",
+      "title": "Commit rangoli",
+      "author": "Aashutosh Gupta",
+      "description": "A year of contributions as a rangoli, poured from loose powder. Every ring is a month and every day has its own motif, which grows with what you did. Smudge it with a finger, change the colours, and see the lamps light up at the end.",
+      "files": [
+        {
+          "path": "components/ui/commit-rangoli.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

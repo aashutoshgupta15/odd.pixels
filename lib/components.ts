@@ -1,4 +1,7 @@
 import { commitBlocks } from "@/content/components/commit-blocks";
+import { commitMetro } from "@/content/components/commit-metro";
+import { commitRangoli } from "@/content/components/commit-rangoli";
+import { commitReceipt } from "@/content/components/commit-receipt";
 import { commitSkyline } from "@/content/components/commit-skyline";
 import { commitVinyl } from "@/content/components/commit-vinyl";
 import { copycatButton } from "@/content/components/copycat-button";
@@ -82,6 +85,9 @@ export const components: ComponentEntry[] = [
   commitVinyl,
   commitSkyline,
   commitBlocks,
+  commitReceipt,
+  commitMetro,
+  commitRangoli,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

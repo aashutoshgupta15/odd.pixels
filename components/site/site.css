@@ -377,6 +377,9 @@
     [data-slot="tin-can-notice"],
     [data-slot="fishing-search"],
     [data-slot="commit-blocks"],
+    [data-slot="commit-metro"],
+    [data-slot="commit-rangoli"],
+    [data-slot="commit-receipt"],
     [data-slot="commit-skyline"],
     [data-slot="commit-vinyl"]
   ) {
@@ -398,6 +401,21 @@
   position: relative;
   --scale: calc(var(--tall) / 640);
   top: calc(34px * var(--scale));
+}
+
+.desk.small > [data-slot="commit-receipt"] {
+  --scale: calc(var(--tall) / 750);
+  top: calc(18px * var(--scale));
+}
+
+.desk.small > [data-slot="commit-metro"] {
+  --scale: calc(var(--tall) / 660);
+  top: calc(24px * var(--scale));
+}
+
+.desk.small > [data-slot="commit-rangoli"] {
+  --scale: calc(var(--tall) / 790);
+  top: calc(18px * var(--scale));
 }
 
 .desk.small > [data-slot="commit-skyline"] {

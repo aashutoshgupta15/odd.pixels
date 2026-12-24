@@ -17,6 +17,9 @@
 - Commit vinyl, the twelfth component, with music.
 - Commit skyline, the thirteenth component.
 - Commit blocks, the fourteenth component, with sound.
+- Commit receipt, the fifteenth component, with sound.
+- Commit metro, the sixteenth component.
+- Commit rangoli, the seventeenth component.
 - A page with every component and a search box. The first page shows five of them.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.

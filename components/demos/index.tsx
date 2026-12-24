@@ -2,6 +2,9 @@ import type { ComponentType } from "react";
 import type { Play } from "@/lib/hand";
 import type { Values } from "@/lib/usage";
 import { CommitBlocksDemo, playCommitBlocks } from "./commit-blocks";
+import { CommitMetroDemo, playCommitMetro } from "./commit-metro";
+import { CommitRangoliDemo, playCommitRangoli } from "./commit-rangoli";
+import { CommitReceiptDemo, playCommitReceipt } from "./commit-receipt";
 import { CommitSkylineDemo, playCommitSkyline } from "./commit-skyline";
 import { CommitVinylDemo, playCommitVinyl } from "./commit-vinyl";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
@@ -38,6 +41,9 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "tin-can-notice": TinCanNoticeDemo,
   "fishing-search": FishingSearchDemo,
   "commit-blocks": CommitBlocksDemo,
+  "commit-metro": CommitMetroDemo,
+  "commit-rangoli": CommitRangoliDemo,
+  "commit-receipt": CommitReceiptDemo,
   "commit-skyline": CommitSkylineDemo,
   "commit-vinyl": CommitVinylDemo,
 };
@@ -56,6 +62,9 @@ export const plays: Record<string, Play> = {
   "tin-can-notice": playTinCanNotice,
   "fishing-search": playFishingSearch,
   "commit-blocks": playCommitBlocks,
+  "commit-metro": playCommitMetro,
+  "commit-rangoli": playCommitRangoli,
+  "commit-receipt": playCommitReceipt,
   "commit-skyline": playCommitSkyline,
   "commit-vinyl": playCommitVinyl,
 };
