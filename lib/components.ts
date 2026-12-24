@@ -6,6 +6,7 @@ import { commitSkyline } from "@/content/components/commit-skyline";
 import { commitVinyl } from "@/content/components/commit-vinyl";
 import { copycatButton } from "@/content/components/copycat-button";
 import { fishingSearch } from "@/content/components/fishing-search";
+import { holdToDelete } from "@/content/components/hold-to-delete";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { kettleLoader } from "@/content/components/kettle-loader";
 import { lostMap404 } from "@/content/components/lost-map-404";
@@ -88,6 +89,7 @@ export const components: ComponentEntry[] = [
   commitReceipt,
   commitMetro,
   commitRangoli,
+  holdToDelete,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

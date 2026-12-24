@@ -9,6 +9,7 @@ import { CommitSkylineDemo, playCommitSkyline } from "./commit-skyline";
 import { CommitVinylDemo, playCommitVinyl } from "./commit-vinyl";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
 import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
+import { HoldToDeleteDemo, playHoldToDelete } from "./hold-to-delete";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { KettleLoaderDemo, playKettleLoader } from "./kettle-loader";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
@@ -30,6 +31,7 @@ export interface DemoProps {
 /** One live demo for each component, by slug. */
 export const demos: Record<string, ComponentType<DemoProps>> = {
   "spotlight-card": SpotlightCardDemo,
+  "hold-to-delete": HoldToDeleteDemo,
   "hold-to-scribble": HoldToScribbleDemo,
   "lost-map-404": LostMap404Demo,
   "copycat-button": CopycatButtonDemo,
@@ -51,6 +53,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
 /** How each demo plays by itself on its card, by slug. */
 export const plays: Record<string, Play> = {
   "spotlight-card": playSpotlightCard,
+  "hold-to-delete": playHoldToDelete,
   "hold-to-scribble": playHoldToScribble,
   "lost-map-404": playLostMap404,
   "copycat-button": playCopycatButton,

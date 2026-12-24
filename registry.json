@@ -225,6 +225,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "hold-to-delete",
+      "type": "registry:ui",
+      "title": "Hold to delete",
+      "author": "Aashutosh Gupta",
+      "description": "A delete button that gets swallowed by a black hole. Hold it and it falls apart into thousands of grains, which race around your finger. Let go and they all fly back. Hold on and it blows up, and nothing is left.",
+      "files": [
+        {
+          "path": "components/ui/hold-to-delete.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
