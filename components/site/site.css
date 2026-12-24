@@ -374,6 +374,7 @@
     [data-slot="kettle-loader"],
     [data-slot="tin-can-notice"],
     [data-slot="fishing-search"],
+    [data-slot="commit-skyline"],
     [data-slot="commit-vinyl"]
   ) {
   min-height: 0;
@@ -388,6 +389,11 @@
 .desk.small > [data-slot="fishing-search"] {
   --scale: tan(atan2(100cqh, 604px));
   top: calc(20px * var(--scale));
+}
+
+.desk.small > [data-slot="commit-skyline"] {
+  --scale: tan(atan2(100cqh, 700px));
+  top: calc(18px * var(--scale));
 }
 
 .desk.small > [data-slot="commit-vinyl"] {
@@ -406,6 +412,12 @@
   grid-template-columns: minmax(0, 1fr);
   place-items: center;
   min-height: 330px;
+}
+.picked {
+  margin: 24px 0 0;
+  color: var(--soft);
+  font: 16px/1.5 var(--body);
+  letter-spacing: 0;
 }
 /* buttons that belong to a demo, not to the component */
 .switches {

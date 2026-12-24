@@ -160,6 +160,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "commit-skyline",
+      "type": "registry:ui",
+      "title": "Commit skyline",
+      "author": "Aashutosh Gupta",
+      "description": "A year of contributions as a city at night. Every week is a building and every day is a floor. The more you did, the taller the floor and the brighter its window. Switch to the last month or week, or turn off the lights.",
+      "files": [
+        {
+          "path": "components/ui/commit-skyline.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
