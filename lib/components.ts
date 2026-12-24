@@ -7,7 +7,6 @@ import { commitVinyl } from "@/content/components/commit-vinyl";
 import { copyBloom } from "@/content/components/copy-bloom";
 import { copycatButton } from "@/content/components/copycat-button";
 import { fishingSearch } from "@/content/components/fishing-search";
-import { holdToDelete } from "@/content/components/hold-to-delete";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { kettleLoader } from "@/content/components/kettle-loader";
 import { lostMap404 } from "@/content/components/lost-map-404";
@@ -18,7 +17,6 @@ import { tapeRange } from "@/content/components/tape-range";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
 import { tinCanNotice } from "@/content/components/tin-can-notice";
 import { stretchNumber } from "@/content/components/stretch-number";
-import { swipeToMorning } from "@/content/components/swipe-to-morning";
 import type { Values } from "@/lib/usage";
 
 /** What people are making when they look for a component. The components page lists them in this order. */
@@ -92,8 +90,6 @@ export const components: ComponentEntry[] = [
   commitReceipt,
   commitMetro,
   commitRangoli,
-  holdToDelete,
-  swipeToMorning,
   copyBloom,
   stretchNumber,
 ];

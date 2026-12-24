@@ -10,7 +10,6 @@ import { CommitVinylDemo, playCommitVinyl } from "./commit-vinyl";
 import { CopyBloomDemo, playCopyBloom } from "./copy-bloom";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
 import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
-import { HoldToDeleteDemo, playHoldToDelete } from "./hold-to-delete";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { KettleLoaderDemo, playKettleLoader } from "./kettle-loader";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
@@ -18,7 +17,6 @@ import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
 import { playStretchNumber, StretchNumberDemo } from "./stretch-number";
-import { SwipeToMorningDemo, playSwipeToMorning } from "./swipe-to-morning";
 import { playTapeRange, TapeRangeDemo } from "./tape-range";
 import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
 import { playTinCanNotice, TinCanNoticeDemo } from "./tin-can-notice";
@@ -34,7 +32,6 @@ export interface DemoProps {
 /** One live demo for each component, by slug. */
 export const demos: Record<string, ComponentType<DemoProps>> = {
   "spotlight-card": SpotlightCardDemo,
-  "hold-to-delete": HoldToDeleteDemo,
   "hold-to-scribble": HoldToScribbleDemo,
   "lost-map-404": LostMap404Demo,
   "copy-bloom": CopyBloomDemo,
@@ -43,7 +40,6 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "ticket-punch-code": TicketPunchCodeDemo,
   "second-thoughts": SecondThoughtsDemo,
   "stretch-number": StretchNumberDemo,
-  "swipe-to-morning": SwipeToMorningDemo,
   "tape-range": TapeRangeDemo,
   "kettle-loader": KettleLoaderDemo,
   "tin-can-notice": TinCanNoticeDemo,
@@ -59,7 +55,6 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
 /** How each demo plays by itself on its card, by slug. */
 export const plays: Record<string, Play> = {
   "spotlight-card": playSpotlightCard,
-  "hold-to-delete": playHoldToDelete,
   "hold-to-scribble": playHoldToScribble,
   "lost-map-404": playLostMap404,
   "copy-bloom": playCopyBloom,
@@ -68,7 +63,6 @@ export const plays: Record<string, Play> = {
   "ticket-punch-code": playTicketPunchCode,
   "second-thoughts": playSecondThoughts,
   "stretch-number": playStretchNumber,
-  "swipe-to-morning": playSwipeToMorning,
   "tape-range": playTapeRange,
   "kettle-loader": playKettleLoader,
   "tin-can-notice": playTinCanNotice,

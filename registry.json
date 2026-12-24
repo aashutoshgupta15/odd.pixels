@@ -227,32 +227,6 @@
       ]
     },
     {
-      "name": "hold-to-delete",
-      "type": "registry:ui",
-      "title": "Hold to delete",
-      "author": "Aashutosh Gupta",
-      "description": "A delete button that gets swallowed by a black hole. Hold it and it falls apart into thousands of grains, which race around your finger. Let go and they all fly back. Hold on and it blows up, and nothing is left.",
-      "files": [
-        {
-          "path": "components/ui/hold-to-delete.tsx",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
-      "name": "swipe-to-morning",
-      "type": "registry:ui",
-      "title": "Swipe to morning",
-      "author": "Aashutosh Gupta",
-      "description": "A swipe slider that is a fogged window on a winter night. Pull the squeegee across and time moves with it, until the sun is up over the town. You can also draw in the fog with a finger.",
-      "files": [
-        {
-          "path": "components/ui/swipe-to-morning.tsx",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
       "name": "copy-bloom",
       "type": "registry:ui",
       "title": "Copy bloom",
