@@ -19,7 +19,7 @@ The example here is called `glow-badge`. Use the same kebab-case name everywhere
 4. **Release it** by adding it to `components` in `lib/components.ts`. The order there is the order on the components page. The first page shows only the five in `featured`.
 5. **Register it** in `registry.json`, with the same title and description. List every npm package it imports under `dependencies`.
 6. **Build the registry** with `npm run registry:build`, and commit the change in `public/r`.
-7. **Add it** to the table in `README.md` and to `CHANGELOG.md`.
+7. **Add it** to `CHANGELOG.md`. The README doesn’t list components.
 
 Something unfinished stays on its own branch. Whatever is on `main` is released.
 
