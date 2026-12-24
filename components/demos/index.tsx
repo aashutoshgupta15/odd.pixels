@@ -17,6 +17,7 @@ import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
+import { playStretchNumber, StretchNumberDemo } from "./stretch-number";
 import { SwipeToMorningDemo, playSwipeToMorning } from "./swipe-to-morning";
 import { playTapeRange, TapeRangeDemo } from "./tape-range";
 import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
@@ -41,6 +42,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "slide-to-pay": SlideToPayDemo,
   "ticket-punch-code": TicketPunchCodeDemo,
   "second-thoughts": SecondThoughtsDemo,
+  "stretch-number": StretchNumberDemo,
   "swipe-to-morning": SwipeToMorningDemo,
   "tape-range": TapeRangeDemo,
   "kettle-loader": KettleLoaderDemo,
@@ -65,6 +67,7 @@ export const plays: Record<string, Play> = {
   "slide-to-pay": playSlideToPay,
   "ticket-punch-code": playTicketPunchCode,
   "second-thoughts": playSecondThoughts,
+  "stretch-number": playStretchNumber,
   "swipe-to-morning": playSwipeToMorning,
   "tape-range": playTapeRange,
   "kettle-loader": playKettleLoader,

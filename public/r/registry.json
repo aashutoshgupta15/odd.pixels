@@ -264,6 +264,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "stretch-number",
+      "type": "registry:ui",
+      "title": "Stretch number",
+      "author": "Aashutosh Gupta",
+      "description": "A slider without a track and without a handle: the number is the slider. Take it and stretch it. The digits get wider and bend into each other, and glow when you pull too far.",
+      "files": [
+        {
+          "path": "components/ui/stretch-number.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
