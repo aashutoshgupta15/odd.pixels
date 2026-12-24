@@ -4,6 +4,7 @@ import { commitRangoli } from "@/content/components/commit-rangoli";
 import { commitReceipt } from "@/content/components/commit-receipt";
 import { commitSkyline } from "@/content/components/commit-skyline";
 import { commitVinyl } from "@/content/components/commit-vinyl";
+import { copyBloom } from "@/content/components/copy-bloom";
 import { copycatButton } from "@/content/components/copycat-button";
 import { fishingSearch } from "@/content/components/fishing-search";
 import { holdToDelete } from "@/content/components/hold-to-delete";
@@ -92,6 +93,7 @@ export const components: ComponentEntry[] = [
   commitRangoli,
   holdToDelete,
   swipeToMorning,
+  copyBloom,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

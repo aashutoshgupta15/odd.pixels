@@ -251,6 +251,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "copy-bloom",
+      "type": "registry:ui",
+      "title": "Copy bloom",
+      "author": "Aashutosh Gupta",
+      "description": "A copy button that copies itself. Press it and it divides into 2, 4, 8 and 16 blue buttons, which open like a flower, spiral into one drop, and turn into a tick.",
+      "files": [
+        {
+          "path": "components/ui/copy-bloom.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

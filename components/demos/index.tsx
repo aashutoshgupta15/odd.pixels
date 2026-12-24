@@ -7,6 +7,7 @@ import { CommitRangoliDemo, playCommitRangoli } from "./commit-rangoli";
 import { CommitReceiptDemo, playCommitReceipt } from "./commit-receipt";
 import { CommitSkylineDemo, playCommitSkyline } from "./commit-skyline";
 import { CommitVinylDemo, playCommitVinyl } from "./commit-vinyl";
+import { CopyBloomDemo, playCopyBloom } from "./copy-bloom";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
 import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
 import { HoldToDeleteDemo, playHoldToDelete } from "./hold-to-delete";
@@ -35,6 +36,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "hold-to-delete": HoldToDeleteDemo,
   "hold-to-scribble": HoldToScribbleDemo,
   "lost-map-404": LostMap404Demo,
+  "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "slide-to-pay": SlideToPayDemo,
   "ticket-punch-code": TicketPunchCodeDemo,
@@ -58,6 +60,7 @@ export const plays: Record<string, Play> = {
   "hold-to-delete": playHoldToDelete,
   "hold-to-scribble": playHoldToScribble,
   "lost-map-404": playLostMap404,
+  "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "slide-to-pay": playSlideToPay,
   "ticket-punch-code": playTicketPunchCode,
