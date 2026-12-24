@@ -21,6 +21,7 @@
 - Commit metro, the sixteenth component.
 - Commit rangoli, the seventeenth component.
 - Hold to delete, the eighteenth component.
+- Swipe to morning, the nineteenth component.
 - A page with every component and a search box. The first page shows five of them.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.

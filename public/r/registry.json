@@ -238,6 +238,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "swipe-to-morning",
+      "type": "registry:ui",
+      "title": "Swipe to morning",
+      "author": "Aashutosh Gupta",
+      "description": "A swipe slider that is a fogged window on a winter night. Pull the squeegee across and time moves with it, until the sun is up over the town. You can also draw in the fog with a finger.",
+      "files": [
+        {
+          "path": "components/ui/swipe-to-morning.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

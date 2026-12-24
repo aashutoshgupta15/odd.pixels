@@ -16,6 +16,7 @@ import { spotlightCard } from "@/content/components/spotlight-card";
 import { tapeRange } from "@/content/components/tape-range";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
 import { tinCanNotice } from "@/content/components/tin-can-notice";
+import { swipeToMorning } from "@/content/components/swipe-to-morning";
 import type { Values } from "@/lib/usage";
 
 /** What people are making when they look for a component. The components page lists them in this order. */
@@ -90,6 +91,7 @@ export const components: ComponentEntry[] = [
   commitMetro,
   commitRangoli,
   holdToDelete,
+  swipeToMorning,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

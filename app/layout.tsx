@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Shantell_Sans, Space_Grotesk } from "next/font/google";
 import type { ReactNode } from "react";
 import { site } from "@/lib/site";
-// Only for the receipt, so the browser loads it when it is needed.
+// Only for the receipt and the fogged window, so the browser loads them when they are needed.
 import "@fontsource/departure-mono/latin-400.css";
+import "@fontsource/gochi-hand/latin-400.css";
 import "./globals.css";
 import "@/components/site/site.css";
 
