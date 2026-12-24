@@ -483,6 +483,109 @@
   margin-bottom: 0;
 }
 
+/* one quiet line at the end of the page */
+.sponsor {
+  padding-bottom: clamp(40px, 5vw, 72px);
+}
+.sponsor > .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 40px;
+  color: var(--soft);
+  line-height: 1.5;
+}
+.sponsor button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+}
+.sponsor button span,
+.sponsor .close {
+  text-decoration-line: underline;
+}
+.sponsor button:hover {
+  text-decoration-thickness: 2px;
+}
+.sponsor svg {
+  width: 21px;
+  height: 18px;
+  fill: var(--field);
+}
+/* the heart fills up from the bottom */
+.sponsor rect {
+  transition: fill 0.12s;
+}
+.sponsor button:is(:hover, :focus-visible) rect {
+  fill: var(--orange);
+}
+/* the code to scan covers the page */
+.sponsor dialog {
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--bg);
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+.sponsor dialog .wrap {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: center;
+  align-items: center;
+  gap: 40px clamp(40px, 7vw, 112px);
+  min-height: 100%;
+  padding-block: 88px 48px;
+}
+.sponsor .close {
+  position: absolute;
+  top: 24px;
+  right: clamp(24px, 17vw - 84px, 320px);
+}
+.sponsor canvas {
+  display: block;
+  margin-left: auto;
+}
+.sponsor .say {
+  max-width: 400px;
+}
+.sponsor .say p {
+  margin-top: 20px;
+  color: var(--soft);
+}
+.sponsor .say a {
+  color: var(--orange);
+}
+.sponsor .here {
+  display: none;
+}
+@media (pointer: coarse) {
+  .sponsor .here {
+    display: block;
+  }
+}
+@media (max-width: 760px) {
+  .sponsor dialog .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sponsor canvas {
+    margin-inline: auto;
+  }
+}
+
 .lost {
   min-height: 100svh;
   display: grid;

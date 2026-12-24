@@ -3,6 +3,7 @@ import { Connect } from "@/components/site/connect";
 import { Hero } from "@/components/site/hero";
 import { LandingPages } from "@/components/site/landing-pages";
 import { Shelf } from "@/components/site/shelf";
+import { Sponsor } from "@/components/site/sponsor";
 import { StructuredData } from "@/components/site/structured-data";
 import { repoUrl, site } from "@/lib/site";
 
@@ -24,6 +25,7 @@ export default function Home() {
       <Shelf />
       <LandingPages />
       <Connect />
+      <Sponsor />
     </main>
   );
 }
