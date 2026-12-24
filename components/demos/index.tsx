@@ -19,6 +19,7 @@ import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
 import { playStretchNumber, StretchNumberDemo } from "./stretch-number";
 import { playTapeRange, TapeRangeDemo } from "./tape-range";
 import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
+import { playUndoOrGone, UndoOrGoneDemo } from "./undo-or-gone";
 import { playTinCanNotice, TinCanNoticeDemo } from "./tin-can-notice";
 
 export interface DemoProps {
@@ -43,6 +44,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "tape-range": TapeRangeDemo,
   "kettle-loader": KettleLoaderDemo,
   "tin-can-notice": TinCanNoticeDemo,
+  "undo-or-gone": UndoOrGoneDemo,
   "fishing-search": FishingSearchDemo,
   "commit-blocks": CommitBlocksDemo,
   "commit-metro": CommitMetroDemo,
@@ -66,6 +68,7 @@ export const plays: Record<string, Play> = {
   "tape-range": playTapeRange,
   "kettle-loader": playKettleLoader,
   "tin-can-notice": playTinCanNotice,
+  "undo-or-gone": playUndoOrGone,
   "fishing-search": playFishingSearch,
   "commit-blocks": playCommitBlocks,
   "commit-metro": playCommitMetro,

@@ -251,6 +251,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "undo-or-gone",
+      "type": "registry:ui",
+      "title": "Undo or gone",
+      "author": "Aashutosh Gupta",
+      "description": "An undo notice where two words share one line. Every second, GONE pushes a little and UNDO gets thinner. The size of UNDO is the time you have left.",
+      "files": [
+        {
+          "path": "components/ui/undo-or-gone.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
