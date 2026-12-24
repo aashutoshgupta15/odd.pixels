@@ -173,6 +173,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "commit-blocks",
+      "type": "registry:ui",
+      "title": "Commit blocks",
+      "author": "Aashutosh Gupta",
+      "description": "A year of contributions that falls into place, one week for every line. Then the tower tips over and becomes the contribution graph, and the longest streak lands last, in gold.",
+      "files": [
+        {
+          "path": "components/ui/commit-blocks.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

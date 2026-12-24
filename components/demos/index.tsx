@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 import type { Play } from "@/lib/hand";
 import type { Values } from "@/lib/usage";
+import { CommitBlocksDemo, playCommitBlocks } from "./commit-blocks";
 import { CommitSkylineDemo, playCommitSkyline } from "./commit-skyline";
 import { CommitVinylDemo, playCommitVinyl } from "./commit-vinyl";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
@@ -36,6 +37,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "kettle-loader": KettleLoaderDemo,
   "tin-can-notice": TinCanNoticeDemo,
   "fishing-search": FishingSearchDemo,
+  "commit-blocks": CommitBlocksDemo,
   "commit-skyline": CommitSkylineDemo,
   "commit-vinyl": CommitVinylDemo,
 };
@@ -53,6 +55,7 @@ export const plays: Record<string, Play> = {
   "kettle-loader": playKettleLoader,
   "tin-can-notice": playTinCanNotice,
   "fishing-search": playFishingSearch,
+  "commit-blocks": playCommitBlocks,
   "commit-skyline": playCommitSkyline,
   "commit-vinyl": playCommitVinyl,
 };

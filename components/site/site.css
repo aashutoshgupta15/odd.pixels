@@ -376,6 +376,7 @@
     [data-slot="kettle-loader"],
     [data-slot="tin-can-notice"],
     [data-slot="fishing-search"],
+    [data-slot="commit-blocks"],
     [data-slot="commit-skyline"],
     [data-slot="commit-vinyl"]
   ) {
@@ -391,6 +392,12 @@
 .desk.small > [data-slot="fishing-search"] {
   --scale: calc(var(--tall) / 604);
   top: calc(20px * var(--scale));
+}
+
+.desk.small > [data-slot="commit-blocks"] {
+  position: relative;
+  --scale: calc(var(--tall) / 640);
+  top: calc(34px * var(--scale));
 }
 
 .desk.small > [data-slot="commit-skyline"] {
