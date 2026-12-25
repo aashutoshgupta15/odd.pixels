@@ -303,6 +303,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "peek-ball",
+      "type": "registry:ui",
+      "title": "Peek ball",
+      "author": "Aashutosh Gupta",
+      "description": "A gallery inside a glass ball. Roll it to look around, and tap a project to go inside. The glass is liquid: it splits into one bubble for each project, and flows together again.",
+      "files": [
+        {
+          "path": "components/ui/peek-ball.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

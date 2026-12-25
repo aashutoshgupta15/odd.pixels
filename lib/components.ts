@@ -12,6 +12,7 @@ import { kettleLoader } from "@/content/components/kettle-loader";
 import { lostMap404 } from "@/content/components/lost-map-404";
 import { notFoundDrop } from "@/content/components/not-found-drop";
 import { notFoundTunnel } from "@/content/components/not-found-tunnel";
+import { peekBall } from "@/content/components/peek-ball";
 import { secondThoughts } from "@/content/components/second-thoughts";
 import { sentenceDialog } from "@/content/components/sentence-dialog";
 import { slideToPay } from "@/content/components/slide-to-pay";
@@ -100,6 +101,7 @@ export const components: ComponentEntry[] = [
   sentenceDialog,
   notFoundTunnel,
   notFoundDrop,
+  peekBall,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

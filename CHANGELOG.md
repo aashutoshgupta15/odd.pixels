@@ -26,6 +26,7 @@
 - Sentence dialog, the twenty-first component.
 - Not found tunnel, the twenty-second component.
 - Not found drop, the twenty-third component.
+- Peek ball, the twenty-fourth component.
 - A page with every component and a search box. The first page shows five of them.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.
