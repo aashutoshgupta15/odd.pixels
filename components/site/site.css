@@ -61,6 +61,26 @@
   max-width: 36ch;
   color: var(--soft);
 }
+/* who made this, and where to find them */
+.intro a {
+  margin-inline: -12px;
+  padding: 12px;
+  color: var(--ink);
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration-color: var(--orange);
+  outline-offset: -8px;
+}
+.intro a:hover {
+  text-decoration-thickness: 2px;
+}
+.intro svg {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.12em;
+  fill: var(--orange);
+  fill-rule: evenodd;
+}
 .odd {
   position: absolute;
   left: 0;

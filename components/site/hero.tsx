@@ -58,7 +58,14 @@ export function Hero() {
           <div className="intro" ref={intro}>
             <h1>A little different. By&nbsp;design.</h1>
             <p>
-              Original interface components and experiments by {site.author}. Free and open source.
+              Original interface components and experiments by{" "}
+              <a href={site.linkedin} rel="me">
+                {site.author}&nbsp;
+                <svg viewBox="0 0 9 9" role="img" aria-label="on LinkedIn">
+                  <path d="M0 0h9v9H0zM2 2v1h1V2zM2 4v3h1V4zM4 4v3h1V5h1v2h1V4z" />
+                </svg>
+              </a>
+              . Free and open source.
             </p>
           </div>
         </div>
