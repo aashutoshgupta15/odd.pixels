@@ -11,6 +11,7 @@ import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { kettleLoader } from "@/content/components/kettle-loader";
 import { lostMap404 } from "@/content/components/lost-map-404";
 import { secondThoughts } from "@/content/components/second-thoughts";
+import { sentenceDialog } from "@/content/components/sentence-dialog";
 import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import { tapeRange } from "@/content/components/tape-range";
@@ -94,6 +95,7 @@ export const components: ComponentEntry[] = [
   copyBloom,
   stretchNumber,
   undoOrGone,
+  sentenceDialog,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

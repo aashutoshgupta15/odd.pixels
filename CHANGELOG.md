@@ -23,6 +23,7 @@
 - Copy bloom, the eighteenth component.
 - Stretch number, the nineteenth component.
 - Undo or gone, the twentieth component.
+- Sentence dialog, the twenty-first component.
 - A page with every component and a search box. The first page shows five of them.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.

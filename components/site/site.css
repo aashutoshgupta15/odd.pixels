@@ -397,6 +397,7 @@
     [data-slot="kettle-loader"],
     [data-slot="tin-can-notice"],
     [data-slot="fishing-search"],
+    [data-slot="sentence-dialog"],
     [data-slot="commit-blocks"],
     [data-slot="commit-metro"],
     [data-slot="commit-rangoli"],
@@ -410,6 +411,12 @@
 .desk.small > [data-slot="tape-range"] {
   --scale: calc(var(--tall) / 500);
   top: calc(43px * var(--scale));
+  max-width: calc(var(--wide) * 1px / var(--scale) - 48px) !important;
+}
+
+.desk.small > [data-slot="sentence-dialog"] {
+  --scale: calc(var(--tall) / 400);
+  top: calc(34px * var(--scale));
   max-width: calc(var(--wide) * 1px / var(--scale) - 48px) !important;
 }
 

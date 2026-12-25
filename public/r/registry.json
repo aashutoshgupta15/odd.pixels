@@ -264,6 +264,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "sentence-dialog",
+      "type": "registry:ui",
+      "title": "Sentence dialog",
+      "author": "Aashutosh Gupta",
+      "description": "A confirm dialog where the question is a sentence with a cursor in it, and the answer is an edit. Keep rewrites the verb. Hold Delete, and the sentence is deleted letter by letter.",
+      "files": [
+        {
+          "path": "components/ui/sentence-dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
