@@ -277,6 +277,9 @@
 .screen :is([data-slot="lost-map-404"], [data-slot="ticket-punch-code"]) > :not([data-scene]) {
   display: none !important;
 }
+.screen :is([data-slot="not-found-tunnel"], [data-slot="not-found-drop"]) > p {
+  display: none;
+}
 .cursor {
   position: absolute;
   left: 0;

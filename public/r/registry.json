@@ -277,6 +277,32 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "not-found-tunnel",
+      "type": "registry:ui",
+      "title": "Not found tunnel",
+      "author": "Aashutosh Gupta",
+      "description": "A 404 page where the zero is a tunnel. Pull it open and walk through five more zeros, each one a paper landscape at another hour of the night, until you’re home.",
+      "files": [
+        {
+          "path": "components/ui/not-found-tunnel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "not-found-drop",
+      "type": "registry:ui",
+      "title": "Not found drop",
+      "author": "Aashutosh Gupta",
+      "description": "A 404 page where you’re on floor 404 and home is on floor 0. Pull the zero down until it’s longer than the page, and fall through it, floor by floor, to the homepage.",
+      "files": [
+        {
+          "path": "components/ui/not-found-drop.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

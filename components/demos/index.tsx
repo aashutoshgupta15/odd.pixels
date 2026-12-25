@@ -13,6 +13,8 @@ import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { KettleLoaderDemo, playKettleLoader } from "./kettle-loader";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
+import { NotFoundDropDemo, playNotFoundDrop } from "./not-found-drop";
+import { NotFoundTunnelDemo, playNotFoundTunnel } from "./not-found-tunnel";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
 import { playSentenceDialog, SentenceDialogDemo } from "./sentence-dialog";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
@@ -36,6 +38,8 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "spotlight-card": SpotlightCardDemo,
   "hold-to-scribble": HoldToScribbleDemo,
   "lost-map-404": LostMap404Demo,
+  "not-found-tunnel": NotFoundTunnelDemo,
+  "not-found-drop": NotFoundDropDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -61,6 +65,8 @@ export const plays: Record<string, Play> = {
   "spotlight-card": playSpotlightCard,
   "hold-to-scribble": playHoldToScribble,
   "lost-map-404": playLostMap404,
+  "not-found-tunnel": playNotFoundTunnel,
+  "not-found-drop": playNotFoundDrop,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,
