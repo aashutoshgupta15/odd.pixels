@@ -9,6 +9,7 @@ import { CommitSkylineDemo, playCommitSkyline } from "./commit-skyline";
 import { CommitVinylDemo, playCommitVinyl } from "./commit-vinyl";
 import { CopyBloomDemo, playCopyBloom } from "./copy-bloom";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
+import { DropSearchDemo, playDropSearch } from "./drop-search";
 import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { KettleLoaderDemo, playKettleLoader } from "./kettle-loader";
@@ -42,6 +43,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "not-found-tunnel": NotFoundTunnelDemo,
   "not-found-drop": NotFoundDropDemo,
   "peek-ball": PeekBallDemo,
+  "drop-search": DropSearchDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -70,6 +72,7 @@ export const plays: Record<string, Play> = {
   "not-found-tunnel": playNotFoundTunnel,
   "not-found-drop": playNotFoundDrop,
   "peek-ball": playPeekBall,
+  "drop-search": playDropSearch,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,

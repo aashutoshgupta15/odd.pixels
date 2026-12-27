@@ -6,6 +6,7 @@ import { commitSkyline } from "@/content/components/commit-skyline";
 import { commitVinyl } from "@/content/components/commit-vinyl";
 import { copyBloom } from "@/content/components/copy-bloom";
 import { copycatButton } from "@/content/components/copycat-button";
+import { dropSearch } from "@/content/components/drop-search";
 import { fishingSearch } from "@/content/components/fishing-search";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { kettleLoader } from "@/content/components/kettle-loader";
@@ -102,6 +103,7 @@ export const components: ComponentEntry[] = [
   notFoundTunnel,
   notFoundDrop,
   peekBall,
+  dropSearch,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

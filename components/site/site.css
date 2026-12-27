@@ -356,6 +356,10 @@
 .detail .demo {
   height: clamp(340px, 42vw, 560px);
 }
+/* a pool full of words needs room, also on a phone */
+.detail .demo:has([data-slot="drop-search"]) {
+  height: clamp(480px, 42vw, 560px);
+}
 .demo .paper {
   display: grid;
   place-items: center;

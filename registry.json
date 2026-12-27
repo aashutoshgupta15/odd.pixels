@@ -316,6 +316,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "drop-search",
+      "type": "registry:ui",
+      "title": "Drop search",
+      "author": "Aashutosh Gupta",
+      "description": "A search box over a pool of floating words. Every letter you type makes a wave. What doesn’t fit sinks, and drops run onto everything that does, with the biggest on the best match.",
+      "files": [
+        {
+          "path": "components/ui/drop-search.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
