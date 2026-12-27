@@ -19,6 +19,7 @@ import { NotFoundDropDemo, playNotFoundDrop } from "./not-found-drop";
 import { NotFoundTunnelDemo, playNotFoundTunnel } from "./not-found-tunnel";
 import { PeekBallDemo, playPeekBall } from "./peek-ball";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
+import { playSkidSparks, SkidSparksDemo } from "./skid-sparks";
 import { playSentenceDialog, SentenceDialogDemo } from "./sentence-dialog";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
@@ -48,6 +49,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "drop-search": DropSearchDemo,
   "missing-o-tabs": MissingOTabsDemo,
   "sundial-number": SundialNumberDemo,
+  "skid-sparks": SkidSparksDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -79,6 +81,7 @@ export const plays: Record<string, Play> = {
   "drop-search": playDropSearch,
   "missing-o-tabs": playMissingOTabs,
   "sundial-number": playSundialNumber,
+  "skid-sparks": playSkidSparks,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,

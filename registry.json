@@ -355,6 +355,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "skid-sparks",
+      "type": "registry:ui",
+      "title": "Skid sparks",
+      "author": "Aashutosh Gupta",
+      "description": "One hour of driving, drawn as the sparks it threw. Every minute is a line, and the same sixty lines become a tyre, a tank, an engine and a road. Roll the tyre to any minute to see how hard it was driven.",
+      "files": [
+        {
+          "path": "components/ui/skid-sparks.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

@@ -30,6 +30,7 @@
 - Drop search, the twenty-fifth component.
 - Missing o tabs, the twenty-sixth component.
 - Sundial number, the twenty-seventh component.
+- Skid sparks, the twenty-eighth component.
 - A page with every component and a search box. The first page shows five of them.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.

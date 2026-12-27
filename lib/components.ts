@@ -16,6 +16,7 @@ import { notFoundDrop } from "@/content/components/not-found-drop";
 import { notFoundTunnel } from "@/content/components/not-found-tunnel";
 import { peekBall } from "@/content/components/peek-ball";
 import { secondThoughts } from "@/content/components/second-thoughts";
+import { skidSparks } from "@/content/components/skid-sparks";
 import { sentenceDialog } from "@/content/components/sentence-dialog";
 import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
@@ -108,6 +109,7 @@ export const components: ComponentEntry[] = [
   dropSearch,
   missingOTabs,
   sundialNumber,
+  skidSparks,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */
