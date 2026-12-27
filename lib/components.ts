@@ -24,6 +24,7 @@ import { ticketPunchCode } from "@/content/components/ticket-punch-code";
 import { tinCanNotice } from "@/content/components/tin-can-notice";
 import { undoOrGone } from "@/content/components/undo-or-gone";
 import { stretchNumber } from "@/content/components/stretch-number";
+import { sundialNumber } from "@/content/components/sundial-number";
 import type { Values } from "@/lib/usage";
 
 /** What people are making when they look for a component. The components page lists them in this order. */
@@ -106,6 +107,7 @@ export const components: ComponentEntry[] = [
   peekBall,
   dropSearch,
   missingOTabs,
+  sundialNumber,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

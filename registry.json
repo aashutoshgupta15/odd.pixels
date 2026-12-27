@@ -342,6 +342,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "sundial-number",
+      "type": "registry:ui",
+      "title": "Sundial number",
+      "author": "Aashutosh Gupta",
+      "description": "A number that stands in the sun, and its shadow is another number: what it will be later. Turn the shadow like on a sundial to look ahead. The further you go, the softer its edge, and when nothing is left, the light goes out.",
+      "files": [
+        {
+          "path": "components/ui/sundial-number.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

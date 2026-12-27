@@ -23,6 +23,7 @@ import { playSentenceDialog, SentenceDialogDemo } from "./sentence-dialog";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
 import { playStretchNumber, StretchNumberDemo } from "./stretch-number";
+import { playSundialNumber, SundialNumberDemo } from "./sundial-number";
 import { playTapeRange, TapeRangeDemo } from "./tape-range";
 import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
 import { playUndoOrGone, UndoOrGoneDemo } from "./undo-or-gone";
@@ -46,6 +47,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "peek-ball": PeekBallDemo,
   "drop-search": DropSearchDemo,
   "missing-o-tabs": MissingOTabsDemo,
+  "sundial-number": SundialNumberDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -76,6 +78,7 @@ export const plays: Record<string, Play> = {
   "peek-ball": playPeekBall,
   "drop-search": playDropSearch,
   "missing-o-tabs": playMissingOTabs,
+  "sundial-number": playSundialNumber,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,
