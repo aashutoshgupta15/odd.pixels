@@ -14,6 +14,7 @@ import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { KettleLoaderDemo, playKettleLoader } from "./kettle-loader";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
+import { MissingOTabsDemo, playMissingOTabs } from "./missing-o-tabs";
 import { NotFoundDropDemo, playNotFoundDrop } from "./not-found-drop";
 import { NotFoundTunnelDemo, playNotFoundTunnel } from "./not-found-tunnel";
 import { PeekBallDemo, playPeekBall } from "./peek-ball";
@@ -44,6 +45,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "not-found-drop": NotFoundDropDemo,
   "peek-ball": PeekBallDemo,
   "drop-search": DropSearchDemo,
+  "missing-o-tabs": MissingOTabsDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -73,6 +75,7 @@ export const plays: Record<string, Play> = {
   "not-found-drop": playNotFoundDrop,
   "peek-ball": playPeekBall,
   "drop-search": playDropSearch,
+  "missing-o-tabs": playMissingOTabs,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,

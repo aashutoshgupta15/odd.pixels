@@ -329,6 +329,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "missing-o-tabs",
+      "type": "registry:ui",
+      "title": "Missing o tabs",
+      "author": "Aashutosh Gupta",
+      "description": "Tabs with one marble, and the marble is the letter o. Pick a tab, and it runs over the other words like over piano keys and falls into the hole in the new one, while the new page comes down in stripes.",
+      "files": [
+        {
+          "path": "components/ui/missing-o-tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

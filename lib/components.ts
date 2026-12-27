@@ -11,6 +11,7 @@ import { fishingSearch } from "@/content/components/fishing-search";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { kettleLoader } from "@/content/components/kettle-loader";
 import { lostMap404 } from "@/content/components/lost-map-404";
+import { missingOTabs } from "@/content/components/missing-o-tabs";
 import { notFoundDrop } from "@/content/components/not-found-drop";
 import { notFoundTunnel } from "@/content/components/not-found-tunnel";
 import { peekBall } from "@/content/components/peek-ball";
@@ -104,6 +105,7 @@ export const components: ComponentEntry[] = [
   notFoundDrop,
   peekBall,
   dropSearch,
+  missingOTabs,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */
