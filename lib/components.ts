@@ -24,6 +24,7 @@ import { tapeRange } from "@/content/components/tape-range";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
 import { tinCanNotice } from "@/content/components/tin-can-notice";
 import { undoOrGone } from "@/content/components/undo-or-gone";
+import { wordsThatPoint } from "@/content/components/words-that-point";
 import { stretchNumber } from "@/content/components/stretch-number";
 import { sundialNumber } from "@/content/components/sundial-number";
 import type { Values } from "@/lib/usage";
@@ -110,6 +111,7 @@ export const components: ComponentEntry[] = [
   missingOTabs,
   sundialNumber,
   skidSparks,
+  wordsThatPoint,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

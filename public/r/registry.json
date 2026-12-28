@@ -368,6 +368,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "words-that-point",
+      "type": "registry:ui",
+      "title": "Words that point",
+      "author": "Aashutosh Gupta",
+      "description": "A sentence and its drawing, made of the same threads. The underline of a word runs out of the text, finds its way between the other words, and draws the thing the word stands for. Point at a word, and its part moves.",
+      "files": [
+        {
+          "path": "components/ui/words-that-point.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

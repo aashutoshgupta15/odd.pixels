@@ -29,6 +29,7 @@ import { playTapeRange, TapeRangeDemo } from "./tape-range";
 import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
 import { playUndoOrGone, UndoOrGoneDemo } from "./undo-or-gone";
 import { playTinCanNotice, TinCanNoticeDemo } from "./tin-can-notice";
+import { playWordsThatPoint, WordsThatPointDemo } from "./words-that-point";
 
 export interface DemoProps {
   values: Values;
@@ -50,6 +51,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "missing-o-tabs": MissingOTabsDemo,
   "sundial-number": SundialNumberDemo,
   "skid-sparks": SkidSparksDemo,
+  "words-that-point": WordsThatPointDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -82,6 +84,7 @@ export const plays: Record<string, Play> = {
   "missing-o-tabs": playMissingOTabs,
   "sundial-number": playSundialNumber,
   "skid-sparks": playSkidSparks,
+  "words-that-point": playWordsThatPoint,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,
