@@ -454,6 +454,96 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "flag-fuse-box",
+      "type": "registry:ui",
+      "title": "Flag fuse box",
+      "author": "Aashutosh Gupta",
+      "description": "Feature flags as a 3D fuse box. A glowing cable runs from each flag to the ones that need it. Switch one off and everything that depends on it trips, with a spark. Switch it back on and they return.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/flag-fuse-box.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "patch-bay",
+      "type": "registry:ui",
+      "title": "Patch bay",
+      "author": "Aashutosh Gupta",
+      "description": "Connect apps with real cables, on a 3D patch bay. Pull a cable from one app to another, or click both. When a login has expired, its plugs hang half out and flicker until someone signs in again.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/patch-bay.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "spend-meter",
+      "type": "registry:ui",
+      "title": "Spend meter",
+      "author": "Aashutosh Gupta",
+      "description": "A 3D electricity meter for what your API costs. One turn of the disc is one cent, so it spins as fast as you spend and starts to glow when that’s too fast. At the limit, the switch trips by itself.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/spend-meter.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "off-the-hook",
+      "type": "registry:ui",
+      "title": "Off the hook",
+      "author": "Aashutosh Gupta",
+      "description": "Do not disturb, as a 3D telephone. Lift the receiver and it’s quiet: what you miss blinks on the keys. Put it back, the phone rings, and everything you missed is delivered.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/off-the-hook.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "undo-crank",
+      "type": "registry:ui",
+      "title": "Undo crank",
+      "author": "Aashutosh Gupta",
+      "description": "Undo and redo as a 3D tape machine. Every edit is written on a piece of tape. Wind the crank back and your edits rewind, one click for each. Wind it forward and they come back.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/undo-crank.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "upload-scale",
+      "type": "registry:ui",
+      "title": "Upload scale",
+      "author": "Aashutosh Gupta",
+      "description": "A file upload that weighs. Every file lands on a 3D scale as a block, as big as it is heavy, and the needle swings to the total. Over the limit, the tray tips and the last file slides off.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/upload-scale.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

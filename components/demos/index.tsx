@@ -14,23 +14,29 @@ import { DateStampDemo, playDateStamp } from "./date-stamp";
 import { DeployKeyDemo, playDeployKey } from "./deploy-key";
 import { DropSearchDemo, playDropSearch } from "./drop-search";
 import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
+import { FlagFuseBoxDemo, playFlagFuseBox } from "./flag-fuse-box";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { KettleLoaderDemo, playKettleLoader } from "./kettle-loader";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
 import { MissingOTabsDemo, playMissingOTabs } from "./missing-o-tabs";
 import { NotFoundDropDemo, playNotFoundDrop } from "./not-found-drop";
 import { NotFoundTunnelDemo, playNotFoundTunnel } from "./not-found-tunnel";
+import { OffTheHookDemo, playOffTheHook } from "./off-the-hook";
 import { OtpPadlockDemo, playOtpPadlock } from "./otp-padlock";
+import { PatchBayDemo, playPatchBay } from "./patch-bay";
 import { PeekBallDemo, playPeekBall } from "./peek-ball";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
+import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
+import { SpendMeterDemo, playSpendMeter } from "./spend-meter";
+import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
 import { playSentenceDialog, SentenceDialogDemo } from "./sentence-dialog";
 import { playSkidSparks, SkidSparksDemo } from "./skid-sparks";
-import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
-import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
+import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
+import { UndoCrankDemo, playUndoCrank } from "./undo-crank";
 import { playStretchNumber, StretchNumberDemo } from "./stretch-number";
 import { playSundialNumber, SundialNumberDemo } from "./sundial-number";
 import { playTapeRange, TapeRangeDemo } from "./tape-range";
-import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
+import { UploadScaleDemo, playUploadScale } from "./upload-scale";
 import { playTightSchedule, TightScheduleDemo } from "./tight-schedule";
 import { playTinCanNotice, TinCanNoticeDemo } from "./tin-can-notice";
 import { playUndoOrGone, UndoOrGoneDemo } from "./undo-or-gone";
@@ -62,6 +68,12 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "otp-padlock": OtpPadlockDemo,
   "deploy-key": DeployKeyDemo,
   "date-stamp": DateStampDemo,
+  "flag-fuse-box": FlagFuseBoxDemo,
+  "patch-bay": PatchBayDemo,
+  "spend-meter": SpendMeterDemo,
+  "off-the-hook": OffTheHookDemo,
+  "undo-crank": UndoCrankDemo,
+  "upload-scale": UploadScaleDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -100,6 +112,12 @@ export const plays: Record<string, Play> = {
   "otp-padlock": playOtpPadlock,
   "deploy-key": playDeployKey,
   "date-stamp": playDateStamp,
+  "flag-fuse-box": playFlagFuseBox,
+  "patch-bay": playPatchBay,
+  "spend-meter": playSpendMeter,
+  "off-the-hook": playOffTheHook,
+  "undo-crank": playUndoCrank,
+  "upload-scale": playUploadScale,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,

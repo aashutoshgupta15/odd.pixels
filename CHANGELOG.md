@@ -37,6 +37,12 @@
 - OTP padlock, the thirty-second component.
 - Deploy key, the thirty-third component.
 - Date stamp, the thirty-fourth component.
+- Flag fuse box, the thirty-fifth component.
+- Patch bay, the thirty-sixth component.
+- Spend meter, the thirty-seventh component.
+- Off the hook, the thirty-eighth component.
+- Undo crank, the thirty-ninth component.
+- Upload scale, the fortieth component.
 - A page with every component and a search box. The first page shows five of them.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.

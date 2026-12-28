@@ -24,16 +24,31 @@ export function Showcase({
   // Each round of playing starts with a fresh component.
   const [round, setRound] = useState(0);
   const [seen, setSeen] = useState(false);
+  // Far away, there is no component at all. A browser only has room for a few 3D pictures at once.
+  const [near, setNear] = useState(true);
 
   useEffect(() => {
     const calm = matchMedia("(prefers-reduced-motion: reduce)");
     const observer = new IntersectionObserver(
-      ([{ isIntersecting }]) => {
+      (entries) => {
+        // a busy page can report leaving and coming back at once: the last one counts
+        const { isIntersecting } = entries.at(-1)!;
         if (calm.matches) return;
         setSeen(isIntersecting);
         if (isIntersecting) setRound((n) => n + 1);
       },
       { threshold: 0.5 },
+    );
+    observer.observe(box.current!);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => setNear(entries.at(-1)!.isIntersecting),
+      {
+        rootMargin: "300px 0px",
+      },
     );
     observer.observe(box.current!);
     return () => observer.disconnect();
@@ -59,13 +74,18 @@ export function Showcase({
   return (
     <li className="showcase">
       <div className="screen" ref={box} inert>
-        <Demo
-          key={`${round}-${take}`}
-          slug={entry.slug}
-          values={defaultValues(entry)}
-          paused={!playing}
-          pretend
-        />
+        {near || seen ? (
+          <Demo
+            key={`${round}-${take}`}
+            slug={entry.slug}
+            values={defaultValues(entry)}
+            paused={!playing}
+            pretend
+          />
+        ) : (
+          // it takes the same room, so that the page doesn't jump
+          <div className="demo" />
+        )}
         <span className="cursor" ref={cursor} hidden={!playing}>
           <svg viewBox="0 0 9 13" shapeRendering="crispEdges">
             <path d="M0 0h1v1h-1zM0 1h2v1h-2zM0 2h1v1h-1zM2 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1zM0 7h1v1h-1zM7 7h1v1h-1zM0 8h1v1h-1zM4 8h5v1h-5zM0 9h1v1h-1zM2 9h1v1h-1zM4 9h1v1h-1zM0 10h2v1h-2zM3 10h1v1h-1zM5 10h1v1h-1zM0 11h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM4 12h2v1h-2z" />

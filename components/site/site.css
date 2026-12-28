@@ -366,7 +366,13 @@
     [data-slot="clipboard-cartridges"],
     [data-slot="otp-padlock"],
     [data-slot="deploy-key"],
-    [data-slot="date-stamp"]
+    [data-slot="date-stamp"],
+    [data-slot="flag-fuse-box"],
+    [data-slot="patch-bay"],
+    [data-slot="spend-meter"],
+    [data-slot="off-the-hook"],
+    [data-slot="undo-crank"],
+    [data-slot="upload-scale"]
   ) {
   height: clamp(480px, 42vw, 560px);
 }

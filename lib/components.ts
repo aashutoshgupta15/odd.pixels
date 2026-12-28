@@ -11,18 +11,22 @@ import { dateStamp } from "@/content/components/date-stamp";
 import { deployKey } from "@/content/components/deploy-key";
 import { dropSearch } from "@/content/components/drop-search";
 import { fishingSearch } from "@/content/components/fishing-search";
+import { flagFuseBox } from "@/content/components/flag-fuse-box";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { kettleLoader } from "@/content/components/kettle-loader";
 import { lostMap404 } from "@/content/components/lost-map-404";
 import { missingOTabs } from "@/content/components/missing-o-tabs";
 import { notFoundDrop } from "@/content/components/not-found-drop";
 import { notFoundTunnel } from "@/content/components/not-found-tunnel";
+import { offTheHook } from "@/content/components/off-the-hook";
 import { otpPadlock } from "@/content/components/otp-padlock";
+import { patchBay } from "@/content/components/patch-bay";
 import { peekBall } from "@/content/components/peek-ball";
 import { secondThoughts } from "@/content/components/second-thoughts";
 import { sentenceDialog } from "@/content/components/sentence-dialog";
 import { skidSparks } from "@/content/components/skid-sparks";
 import { slideToPay } from "@/content/components/slide-to-pay";
+import { spendMeter } from "@/content/components/spend-meter";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import { stretchNumber } from "@/content/components/stretch-number";
 import { sundialNumber } from "@/content/components/sundial-number";
@@ -30,7 +34,9 @@ import { tapeRange } from "@/content/components/tape-range";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
 import { tightSchedule } from "@/content/components/tight-schedule";
 import { tinCanNotice } from "@/content/components/tin-can-notice";
+import { undoCrank } from "@/content/components/undo-crank";
 import { undoOrGone } from "@/content/components/undo-or-gone";
+import { uploadScale } from "@/content/components/upload-scale";
 import { wordsThatPoint } from "@/content/components/words-that-point";
 import type { Values } from "@/lib/usage";
 
@@ -122,6 +128,12 @@ export const components: ComponentEntry[] = [
   otpPadlock,
   deployKey,
   dateStamp,
+  flagFuseBox,
+  patchBay,
+  spendMeter,
+  offTheHook,
+  undoCrank,
+  uploadScale,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */
