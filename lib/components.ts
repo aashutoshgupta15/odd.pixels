@@ -22,6 +22,7 @@ import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
 import { tapeRange } from "@/content/components/tape-range";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
+import { tightSchedule } from "@/content/components/tight-schedule";
 import { tinCanNotice } from "@/content/components/tin-can-notice";
 import { undoOrGone } from "@/content/components/undo-or-gone";
 import { wordsThatPoint } from "@/content/components/words-that-point";
@@ -112,6 +113,7 @@ export const components: ComponentEntry[] = [
   sundialNumber,
   skidSparks,
   wordsThatPoint,
+  tightSchedule,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

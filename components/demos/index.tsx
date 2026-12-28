@@ -27,6 +27,7 @@ import { playStretchNumber, StretchNumberDemo } from "./stretch-number";
 import { playSundialNumber, SundialNumberDemo } from "./sundial-number";
 import { playTapeRange, TapeRangeDemo } from "./tape-range";
 import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
+import { playTightSchedule, TightScheduleDemo } from "./tight-schedule";
 import { playUndoOrGone, UndoOrGoneDemo } from "./undo-or-gone";
 import { playTinCanNotice, TinCanNoticeDemo } from "./tin-can-notice";
 import { playWordsThatPoint, WordsThatPointDemo } from "./words-that-point";
@@ -52,6 +53,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "sundial-number": SundialNumberDemo,
   "skid-sparks": SkidSparksDemo,
   "words-that-point": WordsThatPointDemo,
+  "tight-schedule": TightScheduleDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -85,6 +87,7 @@ export const plays: Record<string, Play> = {
   "sundial-number": playSundialNumber,
   "skid-sparks": playSkidSparks,
   "words-that-point": playWordsThatPoint,
+  "tight-schedule": playTightSchedule,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,
