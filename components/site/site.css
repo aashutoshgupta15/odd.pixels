@@ -363,7 +363,10 @@
     [data-slot="skid-sparks"],
     [data-slot="words-that-point"],
     [data-slot="tight-schedule"],
-    [data-slot="clipboard-cartridges"]
+    [data-slot="clipboard-cartridges"],
+    [data-slot="otp-padlock"],
+    [data-slot="deploy-key"],
+    [data-slot="date-stamp"]
   ) {
   height: clamp(480px, 42vw, 560px);
 }

@@ -7,6 +7,8 @@ import { commitSkyline } from "@/content/components/commit-skyline";
 import { commitVinyl } from "@/content/components/commit-vinyl";
 import { copyBloom } from "@/content/components/copy-bloom";
 import { copycatButton } from "@/content/components/copycat-button";
+import { dateStamp } from "@/content/components/date-stamp";
+import { deployKey } from "@/content/components/deploy-key";
 import { dropSearch } from "@/content/components/drop-search";
 import { fishingSearch } from "@/content/components/fishing-search";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
@@ -15,20 +17,21 @@ import { lostMap404 } from "@/content/components/lost-map-404";
 import { missingOTabs } from "@/content/components/missing-o-tabs";
 import { notFoundDrop } from "@/content/components/not-found-drop";
 import { notFoundTunnel } from "@/content/components/not-found-tunnel";
+import { otpPadlock } from "@/content/components/otp-padlock";
 import { peekBall } from "@/content/components/peek-ball";
 import { secondThoughts } from "@/content/components/second-thoughts";
-import { skidSparks } from "@/content/components/skid-sparks";
 import { sentenceDialog } from "@/content/components/sentence-dialog";
+import { skidSparks } from "@/content/components/skid-sparks";
 import { slideToPay } from "@/content/components/slide-to-pay";
 import { spotlightCard } from "@/content/components/spotlight-card";
+import { stretchNumber } from "@/content/components/stretch-number";
+import { sundialNumber } from "@/content/components/sundial-number";
 import { tapeRange } from "@/content/components/tape-range";
 import { ticketPunchCode } from "@/content/components/ticket-punch-code";
 import { tightSchedule } from "@/content/components/tight-schedule";
 import { tinCanNotice } from "@/content/components/tin-can-notice";
 import { undoOrGone } from "@/content/components/undo-or-gone";
 import { wordsThatPoint } from "@/content/components/words-that-point";
-import { stretchNumber } from "@/content/components/stretch-number";
-import { sundialNumber } from "@/content/components/sundial-number";
 import type { Values } from "@/lib/usage";
 
 /** What people are making when they look for a component. The components page lists them in this order. */
@@ -116,6 +119,9 @@ export const components: ComponentEntry[] = [
   wordsThatPoint,
   tightSchedule,
   clipboardCartridges,
+  otpPadlock,
+  deployKey,
+  dateStamp,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

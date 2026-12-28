@@ -34,6 +34,9 @@
 - Words that point, the twenty-ninth component.
 - Tight schedule, the thirtieth component.
 - Clipboard cartridges, the thirty-first component.
+- OTP padlock, the thirty-second component.
+- Deploy key, the thirty-third component.
+- Date stamp, the thirty-fourth component.
 - A page with every component and a search box. The first page shows five of them.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.

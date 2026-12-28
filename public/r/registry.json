@@ -409,6 +409,51 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "otp-padlock",
+      "type": "registry:ui",
+      "title": "OTP padlock",
+      "author": "Aashutosh Gupta",
+      "description": "A field for a one-time code, as number wheels on a 3D padlock. Paste the code and the wheels spin into place one by one. The right code pops the shackle, and a wrong one rattles the lock.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/otp-padlock.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "deploy-key",
+      "type": "registry:ui",
+      "title": "Deploy key",
+      "author": "Aashutosh Gupta",
+      "description": "A deploy button that is a real key. A 3D machine cuts one tooth into it for every check that passes. With all its teeth, the key turns the lock and you are live. Before that, it goes in, but it won’t turn.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/deploy-key.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "date-stamp",
+      "type": "registry:ui",
+      "title": "Date stamp",
+      "author": "Aashutosh Gupta",
+      "description": "A date picker made from a 3D rubber stamp. Roll the bands for day, month and year, press the knob, and it prints the date on a sheet of paper, in ink that is never quite even.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/date-stamp.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

@@ -10,6 +10,8 @@ import { CommitSkylineDemo, playCommitSkyline } from "./commit-skyline";
 import { CommitVinylDemo, playCommitVinyl } from "./commit-vinyl";
 import { CopyBloomDemo, playCopyBloom } from "./copy-bloom";
 import { CopycatButtonDemo, playCopycatButton } from "./copycat-button";
+import { DateStampDemo, playDateStamp } from "./date-stamp";
+import { DeployKeyDemo, playDeployKey } from "./deploy-key";
 import { DropSearchDemo, playDropSearch } from "./drop-search";
 import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
@@ -18,10 +20,11 @@ import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
 import { MissingOTabsDemo, playMissingOTabs } from "./missing-o-tabs";
 import { NotFoundDropDemo, playNotFoundDrop } from "./not-found-drop";
 import { NotFoundTunnelDemo, playNotFoundTunnel } from "./not-found-tunnel";
+import { OtpPadlockDemo, playOtpPadlock } from "./otp-padlock";
 import { PeekBallDemo, playPeekBall } from "./peek-ball";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
-import { playSkidSparks, SkidSparksDemo } from "./skid-sparks";
 import { playSentenceDialog, SentenceDialogDemo } from "./sentence-dialog";
+import { playSkidSparks, SkidSparksDemo } from "./skid-sparks";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
 import { playStretchNumber, StretchNumberDemo } from "./stretch-number";
@@ -29,8 +32,8 @@ import { playSundialNumber, SundialNumberDemo } from "./sundial-number";
 import { playTapeRange, TapeRangeDemo } from "./tape-range";
 import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
 import { playTightSchedule, TightScheduleDemo } from "./tight-schedule";
-import { playUndoOrGone, UndoOrGoneDemo } from "./undo-or-gone";
 import { playTinCanNotice, TinCanNoticeDemo } from "./tin-can-notice";
+import { playUndoOrGone, UndoOrGoneDemo } from "./undo-or-gone";
 import { playWordsThatPoint, WordsThatPointDemo } from "./words-that-point";
 
 export interface DemoProps {
@@ -56,6 +59,9 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "words-that-point": WordsThatPointDemo,
   "tight-schedule": TightScheduleDemo,
   "clipboard-cartridges": ClipboardCartridgesDemo,
+  "otp-padlock": OtpPadlockDemo,
+  "deploy-key": DeployKeyDemo,
+  "date-stamp": DateStampDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -91,6 +97,9 @@ export const plays: Record<string, Play> = {
   "words-that-point": playWordsThatPoint,
   "tight-schedule": playTightSchedule,
   "clipboard-cartridges": playClipboardCartridges,
+  "otp-padlock": playOtpPadlock,
+  "deploy-key": playDeployKey,
+  "date-stamp": playDateStamp,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,
