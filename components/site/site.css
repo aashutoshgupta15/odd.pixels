@@ -204,13 +204,25 @@
   display: flex;
   flex-wrap: wrap;
   align-items: end;
-  justify-content: space-between;
-  gap: 16px 32px;
+  gap: 16px;
   margin-bottom: clamp(80px, 10vw, 152px);
 }
 .tools .pause {
   min-height: 52px;
-  margin: 0;
+  margin: 0 0 0 auto;
+}
+.only {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 20px;
+  border: 1px solid var(--field);
+  background: var(--card);
+  color: var(--ink);
+}
+.only:is(:hover, [aria-pressed="true"]) {
+  border-color: var(--orange);
 }
 .library .nothing h3 {
   font-size: 24px;
@@ -295,12 +307,17 @@
 .cursor[data-pressed] svg {
   transform: scale(0.8);
 }
-.showcase h3 {
+.name {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
-  margin-top: 32px;
+  gap: 8px;
+  margin-top: 20px;
+}
+.showcase h3 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
   font-size: 20px;
   letter-spacing: -0.01em;
 }
@@ -332,9 +349,61 @@
   transform: translate(3px, -3px);
 }
 .showcase > p {
-  margin-top: 8px;
+  margin-top: 0;
   color: var(--soft);
 }
+
+/* a heart that keeps a component: on a card, it sits above the link */
+.keep {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 48px;
+  height: 48px;
+  color: var(--soft);
+}
+.name .keep {
+  margin-right: -15px;
+}
+.keep.words {
+  margin-top: 28px;
+}
+.keep:is(:hover, [data-saved]) {
+  color: var(--ink);
+}
+.heart {
+  flex: none;
+  width: 18px;
+  overflow: visible;
+  fill: currentcolor;
+}
+.heart .full {
+  fill: var(--orange);
+  clip-path: inset(100% 0 0);
+}
+:is(.keep:hover, [data-saved]) > .heart {
+  fill: var(--orange);
+}
+[data-saved] > .heart .full {
+  clip-path: inset(0);
+}
+/* it fills from the bottom, one row of pixels at a time, and hops */
+[data-tapped] > .heart .full {
+  transition: clip-path 0.3s steps(6);
+}
+[data-tapped][data-saved] > .heart {
+  animation: hop 0.4s 0.15s steps(4);
+}
+@keyframes hop {
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
 .get {
   display: inline-flex;
   align-items: center;
@@ -698,5 +767,8 @@
 @media (prefers-reduced-motion: reduce) {
   .pause {
     display: none;
+  }
+  .heart {
+    animation: none !important;
   }
 }

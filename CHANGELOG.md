@@ -45,6 +45,7 @@
 - Upload scale, the fortieth component.
 - Over under drive, the forty-first component.
 - A page with every component and a search box. The first page shows five of them.
+- Favourites: a heart on every component, and a filter on the components page. They’re saved in the visitor’s browser.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.
 - A GitHub link on every page.

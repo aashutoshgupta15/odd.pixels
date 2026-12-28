@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Demo, plays } from "@/components/demos";
+import { Heart } from "@/components/site/heart";
 import { type ComponentEntry, defaultValues } from "@/lib/components";
 import { playDemo } from "@/lib/hand";
 
@@ -96,12 +97,15 @@ export function Showcase({
           </svg>
         </span>
       </div>
-      <h3>
-        <Link href={`/components/${entry.slug}`}>{entry.name}</Link>
-        <svg viewBox="0 0 7 7" aria-hidden="true">
-          <path d="M1 0h6v6h-1v-4h-1v1h-1v1h-1v1h-1v1h-1v1h-1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h-4z" />
-        </svg>
-      </h3>
+      <div className="name">
+        <h3>
+          <Link href={`/components/${entry.slug}`}>{entry.name}</Link>
+          <svg viewBox="0 0 7 7" aria-hidden="true">
+            <path d="M1 0h6v6h-1v-4h-1v1h-1v1h-1v1h-1v1h-1v1h-1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h-4z" />
+          </svg>
+        </h3>
+        <Heart slug={entry.slug} name={entry.name} />
+      </div>
       <p>{entry.teaser}</p>
     </li>
   );

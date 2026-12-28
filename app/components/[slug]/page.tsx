@@ -7,6 +7,7 @@ import { PixelTitle } from "@/components/docs/pixel-title";
 import { Reference } from "@/components/docs/reference";
 import { Uses } from "@/components/docs/uses";
 import { Workbench } from "@/components/docs/workbench";
+import { Heart } from "@/components/site/heart";
 import { StructuredData } from "@/components/site/structured-data";
 import { components, getComponent, plainName } from "@/lib/components";
 import { repoUrl, site } from "@/lib/site";
@@ -66,6 +67,7 @@ export default async function ComponentPage({ params }: Props) {
       <PixelTitle>{entry.name}</PixelTitle>
       <p className="kind">{plainName(entry)}</p>
       <p className="lead">{entry.description}</p>
+      <Heart slug={entry.slug} name={entry.name} words />
       <Workbench slug={entry.slug} source={source} />
       <Uses entry={entry} />
       <Reference entry={entry} />

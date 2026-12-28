@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { HeartIcon } from "@/components/site/heart";
 import { usePause } from "@/components/site/pause";
 import { Showcase } from "@/components/site/showcase";
 import { findComponents } from "@/lib/components";
+import { useFavourites } from "@/lib/favourites";
 
 /** Every released component, playing by itself, with a search box. */
 export function Library() {
@@ -12,7 +14,12 @@ export function Library() {
   const [typed, setTyped] = useState("");
   const search = useRef<HTMLInputElement>(null);
   const words = typed.trim();
-  const found = findComponents(words);
+  const favourites = useFavourites();
+  // The favourites filter keeps what it started with, so a heart tapped by mistake can be tapped back.
+  const [kept, setKept] = useState<readonly string[] | null>(null);
+  const found = findComponents(words).filter(
+    ({ slug }) => !kept || kept.includes(slug) || favourites.includes(slug),
+  );
 
   /** Moves the search box up when it's low on the screen, so the results show under it. */
   function makeRoom() {
@@ -53,8 +60,18 @@ export function Library() {
             }}
             onKeyDown={(e) => e.key === "Escape" && setTyped("")}
           />
-          <span role="status">{words && `${found.length} found`}</span>
+          <span role="status">{(words || kept) && `${found.length} found`}</span>
         </form>
+        <button
+          className="only"
+          type="button"
+          aria-pressed={!!kept}
+          data-saved={!!kept || undefined}
+          onClick={() => setKept(kept ? null : favourites)}
+        >
+          <HeartIcon />
+          Favourites
+        </button>
         {button}
       </div>
       {found.length > 0 ? (
@@ -65,15 +82,30 @@ export function Library() {
         </ul>
       ) : (
         <div className="nothing">
-          <h3>Nothing for “{words}” yet.</h3>
-          <p>
-            Try another word, or <Link href="/#connect">tell me what you’d like to see</Link>.
-          </p>
+          {!kept ? (
+            <>
+              <h3>Nothing for “{words}” yet.</h3>
+              <p>
+                Try another word, or <Link href="/#connect">tell me what you’d like to see</Link>.
+              </p>
+            </>
+          ) : words ? (
+            <>
+              <h3>Nothing for “{words}” in your favourites.</h3>
+              <p>Try another word, or look through every component.</p>
+            </>
+          ) : (
+            <>
+              <h3>No favourites yet.</h3>
+              <p>Tap the heart on a component you like. It’s saved here, in this browser.</p>
+            </>
+          )}
           <button
             className="pause"
             type="button"
             onClick={() => {
               setTyped("");
+              setKept(null);
               search.current?.focus();
             }}
           >
