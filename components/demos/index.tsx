@@ -23,6 +23,7 @@ import { NotFoundDropDemo, playNotFoundDrop } from "./not-found-drop";
 import { NotFoundTunnelDemo, playNotFoundTunnel } from "./not-found-tunnel";
 import { OffTheHookDemo, playOffTheHook } from "./off-the-hook";
 import { OtpPadlockDemo, playOtpPadlock } from "./otp-padlock";
+import { OverUnderDriveDemo, playOverUnderDrive } from "./over-under-drive";
 import { PatchBayDemo, playPatchBay } from "./patch-bay";
 import { PeekBallDemo, playPeekBall } from "./peek-ball";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
@@ -74,6 +75,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "off-the-hook": OffTheHookDemo,
   "undo-crank": UndoCrankDemo,
   "upload-scale": UploadScaleDemo,
+  "over-under-drive": OverUnderDriveDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -118,6 +120,7 @@ export const plays: Record<string, Play> = {
   "off-the-hook": playOffTheHook,
   "undo-crank": playUndoCrank,
   "upload-scale": playUploadScale,
+  "over-under-drive": playOverUnderDrive,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,

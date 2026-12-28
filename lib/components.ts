@@ -20,6 +20,7 @@ import { notFoundDrop } from "@/content/components/not-found-drop";
 import { notFoundTunnel } from "@/content/components/not-found-tunnel";
 import { offTheHook } from "@/content/components/off-the-hook";
 import { otpPadlock } from "@/content/components/otp-padlock";
+import { overUnderDrive } from "@/content/components/over-under-drive";
 import { patchBay } from "@/content/components/patch-bay";
 import { peekBall } from "@/content/components/peek-ball";
 import { secondThoughts } from "@/content/components/second-thoughts";
@@ -134,6 +135,7 @@ export const components: ComponentEntry[] = [
   offTheHook,
   undoCrank,
   uploadScale,
+  overUnderDrive,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

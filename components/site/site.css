@@ -372,7 +372,8 @@
     [data-slot="spend-meter"],
     [data-slot="off-the-hook"],
     [data-slot="undo-crank"],
-    [data-slot="upload-scale"]
+    [data-slot="upload-scale"],
+    [data-slot="over-under-drive"]
   ) {
   height: clamp(480px, 42vw, 560px);
 }

@@ -544,6 +544,21 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "over-under-drive",
+      "type": "registry:ui",
+      "title": "Over under drive",
+      "author": "Aashutosh Gupta",
+      "description": "A turn card you can drive. A dark 3D city from the driver’s seat, where the road splits into two heights. Drag the map to drive, and flick up or down to change to the other road.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/over-under-drive.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
