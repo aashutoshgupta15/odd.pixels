@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 import type { Play } from "@/lib/hand";
 import type { Values } from "@/lib/usage";
+import { ClipboardCartridgesDemo, playClipboardCartridges } from "./clipboard-cartridges";
 import { CommitBlocksDemo, playCommitBlocks } from "./commit-blocks";
 import { CommitMetroDemo, playCommitMetro } from "./commit-metro";
 import { CommitRangoliDemo, playCommitRangoli } from "./commit-rangoli";
@@ -54,6 +55,7 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "skid-sparks": SkidSparksDemo,
   "words-that-point": WordsThatPointDemo,
   "tight-schedule": TightScheduleDemo,
+  "clipboard-cartridges": ClipboardCartridgesDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -88,6 +90,7 @@ export const plays: Record<string, Play> = {
   "skid-sparks": playSkidSparks,
   "words-that-point": playWordsThatPoint,
   "tight-schedule": playTightSchedule,
+  "clipboard-cartridges": playClipboardCartridges,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,

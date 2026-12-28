@@ -394,6 +394,21 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "clipboard-cartridges",
+      "type": "registry:ui",
+      "title": "Clipboard cartridges",
+      "author": "Aashutosh Gupta",
+      "description": "A clipboard you can touch. Everything people copy becomes a 3D cartridge with its first words on the label. Push one into the slot, and it clunks in, glows, and pastes its text where they were writing.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/clipboard-cartridges.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

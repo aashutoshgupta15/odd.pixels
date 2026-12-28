@@ -1,3 +1,4 @@
+import { clipboardCartridges } from "@/content/components/clipboard-cartridges";
 import { commitBlocks } from "@/content/components/commit-blocks";
 import { commitMetro } from "@/content/components/commit-metro";
 import { commitRangoli } from "@/content/components/commit-rangoli";
@@ -114,6 +115,7 @@ export const components: ComponentEntry[] = [
   skidSparks,
   wordsThatPoint,
   tightSchedule,
+  clipboardCartridges,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

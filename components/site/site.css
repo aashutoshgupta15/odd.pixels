@@ -362,7 +362,8 @@
     [data-slot="drop-search"],
     [data-slot="skid-sparks"],
     [data-slot="words-that-point"],
-    [data-slot="tight-schedule"]
+    [data-slot="tight-schedule"],
+    [data-slot="clipboard-cartridges"]
   ) {
   height: clamp(480px, 42vw, 560px);
 }
