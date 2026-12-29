@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { toggleFavourite, useIsFavourite } from "@/lib/favourites";
+import { favourites } from "@/lib/lists";
 
 /** A heart in pixels. It fills up when it's inside something with `data-saved`. */
 export function HeartIcon() {
@@ -15,7 +15,7 @@ export function HeartIcon() {
 
 /** Saves a component in the visitor's browser. On a card it's only the heart. */
 export function Heart({ slug, name, words }: { slug: string; name: string; words?: boolean }) {
-  const saved = useIsFavourite(slug);
+  const saved = favourites.useHas(slug);
   // Hearts that were already saved are simply full when the page opens. Only a tap plays.
   const [tapped, setTapped] = useState(false);
 
@@ -29,7 +29,7 @@ export function Heart({ slug, name, words }: { slug: string; name: string; words
       data-tapped={tapped || undefined}
       onClick={() => {
         setTapped(true);
-        toggleFavourite(slug);
+        favourites.set(slug, !saved);
       }}
     >
       <HeartIcon />

@@ -18,6 +18,20 @@
   font-size: clamp(28px, 2.8vw, 40px);
   margin-top: clamp(136px, 15vw, 232px);
 }
+.detail .copying {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 32px;
+  margin-top: clamp(136px, 15vw, 232px);
+}
+.detail .copying h2 {
+  margin-top: 0;
+}
+.copying .keep {
+  margin-top: 0;
+}
 .detail h1 .spoken,
 .index h1 .spoken {
   position: absolute;

@@ -3,7 +3,9 @@
 import { type KeyboardEvent, useRef, useState } from "react";
 import { Demo } from "@/components/demos";
 import { CodeBlock } from "@/components/docs/code-block";
+import { UsedButton } from "@/components/site/used";
 import { defaultValues, getComponent } from "@/lib/components";
+import { used } from "@/lib/lists";
 import { installCommand } from "@/lib/site";
 import type { ComponentSource } from "@/lib/source";
 
@@ -24,6 +26,8 @@ export function Workbench({ slug, source }: { slug: string; source: ComponentSou
   const values = Object.fromEntries(
     Object.entries(typed).map(([k, v]) => [k, typeof v === "string" ? v.trim() || defaults[k] : v]),
   );
+
+  const markUsed = () => used.set(slug, true);
 
   function switchTab(e: KeyboardEvent) {
     if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
@@ -68,7 +72,10 @@ export function Workbench({ slug, source }: { slug: string; source: ComponentSou
         </button>
       </form>
 
-      <h2>Copy the code</h2>
+      <div className="copying">
+        <h2>Copy the code</h2>
+        <UsedButton slug={slug} />
+      </div>
       <div className="tabs" role="tablist" aria-label="Code format" ref={tabs}>
         {TABS.map((t) => (
           <button
@@ -86,10 +93,15 @@ export function Workbench({ slug, source }: { slug: string; source: ComponentSou
           </button>
         ))}
       </div>
-      <div id="code-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
+      {/* copying by hand counts too */}
+      <div id="code-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} onCopy={markUsed}>
         {tab === "react" ? (
           <>
-            <CodeBlock label="Install it with the shadcn CLI" code={installCommand(slug)} />
+            <CodeBlock
+              label="Install it with the shadcn CLI"
+              code={installCommand(slug)}
+              onCopied={markUsed}
+            />
             <CodeBlock
               label={
                 <>
@@ -97,14 +109,20 @@ export function Workbench({ slug, source }: { slug: string; source: ComponentSou
                 </>
               }
               code={source.react}
+              onCopied={markUsed}
             />
-            <CodeBlock label="Then use it with your settings" code={entry.usage.react(values)} />
+            <CodeBlock
+              label="Then use it with your settings"
+              code={entry.usage.react(values)}
+              onCopied={markUsed}
+            />
           </>
         ) : (
           <CodeBlock
             key="html"
             label="Paste this into your page, with your settings included"
             code={entry.usage.html(values, source.script)}
+            onCopied={markUsed}
           />
         )}
       </div>

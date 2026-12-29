@@ -21,7 +21,15 @@ function highlight(code: string): ReactNode[] {
   return parts;
 }
 
-export function CodeBlock({ label, code }: { label: ReactNode; code: string }) {
+export function CodeBlock({
+  label,
+  code,
+  onCopied,
+}: {
+  label: ReactNode;
+  code: string;
+  onCopied?: () => void;
+}) {
   const pre = useRef<HTMLPreElement>(null);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const [status, setStatus] = useState("Copy");
@@ -31,6 +39,7 @@ export function CodeBlock({ label, code }: { label: ReactNode; code: string }) {
     try {
       await navigator.clipboard.writeText(code);
       setStatus("Copied");
+      onCopied?.();
     } catch {
       // No clipboard access: select the code so the keyboard shortcut works.
       getSelection()?.selectAllChildren(pre.current!);

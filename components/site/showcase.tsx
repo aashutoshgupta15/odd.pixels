@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Demo, plays } from "@/components/demos";
 import { Heart } from "@/components/site/heart";
+import { UsedMark } from "@/components/site/used";
 import { type ComponentEntry, defaultValues } from "@/lib/components";
 import { playDemo } from "@/lib/hand";
 
@@ -104,6 +105,7 @@ export function Showcase({
             <path d="M1 0h6v6h-1v-4h-1v1h-1v1h-1v1h-1v1h-1v1h-1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h-4z" />
           </svg>
         </h3>
+        <UsedMark slug={entry.slug} />
         <Heart slug={entry.slug} name={entry.name} />
       </div>
       <p>{entry.teaser}</p>

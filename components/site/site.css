@@ -211,6 +211,10 @@
   min-height: 52px;
   margin: 0 0 0 auto;
 }
+.lists {
+  display: flex;
+  gap: 8px;
+}
 .only {
   display: inline-flex;
   align-items: center;
@@ -372,8 +376,20 @@
 .keep.words {
   margin-top: 28px;
 }
-.keep:is(:hover, [data-saved]) {
+.keep:is(:hover, [data-saved], [data-used]) {
   color: var(--ink);
+}
+.mark {
+  display: flex;
+  margin-left: auto;
+}
+.tick {
+  flex: none;
+  width: 18px;
+  fill: currentcolor;
+}
+[data-used] > .tick {
+  fill: var(--orange);
 }
 .heart {
   flex: none;
@@ -738,6 +754,9 @@
 @media (max-width: 1100px) {
   .grid.short {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tools .pause {
+    margin-left: 0;
   }
 }
 @media (max-width: 760px) {

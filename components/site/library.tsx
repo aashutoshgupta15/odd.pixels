@@ -5,8 +5,9 @@ import { useEffect, useRef, useState } from "react";
 import { HeartIcon } from "@/components/site/heart";
 import { usePause } from "@/components/site/pause";
 import { Showcase } from "@/components/site/showcase";
+import { TickIcon } from "@/components/site/used";
 import { findComponents } from "@/lib/components";
-import { useFavourites } from "@/lib/favourites";
+import { favourites, used } from "@/lib/lists";
 
 /** Every released component, playing by itself, with a search box. */
 export function Library() {
@@ -14,12 +15,18 @@ export function Library() {
   const [typed, setTyped] = useState("");
   const search = useRef<HTMLInputElement>(null);
   const words = typed.trim();
-  const favourites = useFavourites();
-  // The favourites filter keeps what it started with, so a heart tapped by mistake can be tapped back.
-  const [kept, setKept] = useState<readonly string[] | null>(null);
+  const lists = { favourites: favourites.useAll(), used: used.useAll() };
+  const [only, setOnly] = useState<keyof typeof lists | null>(null);
+  // A filter keeps what it started with, so a heart tapped by mistake can be tapped back.
+  const [kept, setKept] = useState<readonly string[]>([]);
   const found = findComponents(words).filter(
-    ({ slug }) => !kept || kept.includes(slug) || favourites.includes(slug),
+    ({ slug }) => !only || kept.includes(slug) || lists[only].includes(slug),
   );
+
+  function filter(list: keyof typeof lists) {
+    setOnly(only === list ? null : list);
+    setKept(lists[list]);
+  }
 
   /** Moves the search box up when it's low on the screen, so the results show under it. */
   function makeRoom() {
@@ -60,18 +67,30 @@ export function Library() {
             }}
             onKeyDown={(e) => e.key === "Escape" && setTyped("")}
           />
-          <span role="status">{(words || kept) && `${found.length} found`}</span>
+          <span role="status">{(words || only) && `${found.length} found`}</span>
         </form>
-        <button
-          className="only"
-          type="button"
-          aria-pressed={!!kept}
-          data-saved={!!kept || undefined}
-          onClick={() => setKept(kept ? null : favourites)}
-        >
-          <HeartIcon />
-          Favourites
-        </button>
+        <div className="lists" role="group" aria-label="Your components">
+          <button
+            className="only"
+            type="button"
+            aria-pressed={only === "favourites"}
+            data-saved={only === "favourites" || undefined}
+            onClick={() => filter("favourites")}
+          >
+            <HeartIcon />
+            Favourites
+          </button>
+          <button
+            className="only"
+            type="button"
+            aria-pressed={only === "used"}
+            data-used={only === "used" || undefined}
+            onClick={() => filter("used")}
+          >
+            <TickIcon />
+            Used
+          </button>
+        </div>
         {button}
       </div>
       {found.length > 0 ? (
@@ -82,7 +101,7 @@ export function Library() {
         </ul>
       ) : (
         <div className="nothing">
-          {!kept ? (
+          {!only ? (
             <>
               <h3>Nothing for “{words}” yet.</h3>
               <p>
@@ -91,8 +110,18 @@ export function Library() {
             </>
           ) : words ? (
             <>
-              <h3>Nothing for “{words}” in your favourites.</h3>
+              <h3>
+                Nothing for “{words}”{" "}
+                {only === "used" ? "among the ones you’ve used" : "in your favourites"}.
+              </h3>
               <p>Try another word, or look through every component.</p>
+            </>
+          ) : only === "used" ? (
+            <>
+              <h3>Nothing used yet.</h3>
+              <p>
+                When you copy a component’s code, it’s listed here. The list stays in this browser.
+              </p>
             </>
           ) : (
             <>
@@ -105,7 +134,7 @@ export function Library() {
             type="button"
             onClick={() => {
               setTyped("");
-              setKept(null);
+              setOnly(null);
               search.current?.focus();
             }}
           >
