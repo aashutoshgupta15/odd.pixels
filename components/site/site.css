@@ -488,7 +488,10 @@
     [data-slot="off-the-hook"],
     [data-slot="undo-crank"],
     [data-slot="upload-scale"],
-    [data-slot="over-under-drive"]
+    [data-slot="over-under-drive"],
+    [data-slot="loud"],
+    [data-slot="weak"],
+    [data-slot="gulp"]
   ) {
   height: clamp(480px, 42vw, 560px);
 }

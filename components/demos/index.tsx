@@ -15,9 +15,11 @@ import { DeployKeyDemo, playDeployKey } from "./deploy-key";
 import { DropSearchDemo, playDropSearch } from "./drop-search";
 import { FishingSearchDemo, playFishingSearch } from "./fishing-search";
 import { FlagFuseBoxDemo, playFlagFuseBox } from "./flag-fuse-box";
+import { GulpDemo, playGulp } from "./gulp";
 import { HoldToScribbleDemo, playHoldToScribble } from "./hold-to-scribble";
 import { KettleLoaderDemo, playKettleLoader } from "./kettle-loader";
 import { LostMap404Demo, playLostMap404 } from "./lost-map-404";
+import { LoudDemo, playLoud } from "./loud";
 import { MissingOTabsDemo, playMissingOTabs } from "./missing-o-tabs";
 import { NotFoundDropDemo, playNotFoundDrop } from "./not-found-drop";
 import { NotFoundTunnelDemo, playNotFoundTunnel } from "./not-found-tunnel";
@@ -27,20 +29,21 @@ import { OverUnderDriveDemo, playOverUnderDrive } from "./over-under-drive";
 import { PatchBayDemo, playPatchBay } from "./patch-bay";
 import { PeekBallDemo, playPeekBall } from "./peek-ball";
 import { SecondThoughtsDemo, playSecondThoughts } from "./second-thoughts";
+import { playSentenceDialog, SentenceDialogDemo } from "./sentence-dialog";
+import { playSkidSparks, SkidSparksDemo } from "./skid-sparks";
 import { SlideToPayDemo, playSlideToPay } from "./slide-to-pay";
 import { SpendMeterDemo, playSpendMeter } from "./spend-meter";
 import { SpotlightCardDemo, playSpotlightCard } from "./spotlight-card";
-import { playSentenceDialog, SentenceDialogDemo } from "./sentence-dialog";
-import { playSkidSparks, SkidSparksDemo } from "./skid-sparks";
-import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
-import { UndoCrankDemo, playUndoCrank } from "./undo-crank";
 import { playStretchNumber, StretchNumberDemo } from "./stretch-number";
 import { playSundialNumber, SundialNumberDemo } from "./sundial-number";
 import { playTapeRange, TapeRangeDemo } from "./tape-range";
-import { UploadScaleDemo, playUploadScale } from "./upload-scale";
+import { TicketPunchCodeDemo, playTicketPunchCode } from "./ticket-punch-code";
 import { playTightSchedule, TightScheduleDemo } from "./tight-schedule";
 import { playTinCanNotice, TinCanNoticeDemo } from "./tin-can-notice";
+import { UndoCrankDemo, playUndoCrank } from "./undo-crank";
 import { playUndoOrGone, UndoOrGoneDemo } from "./undo-or-gone";
+import { UploadScaleDemo, playUploadScale } from "./upload-scale";
+import { WeakDemo, playWeak } from "./weak";
 import { playWordsThatPoint, WordsThatPointDemo } from "./words-that-point";
 
 export interface DemoProps {
@@ -76,6 +79,9 @@ export const demos: Record<string, ComponentType<DemoProps>> = {
   "undo-crank": UndoCrankDemo,
   "upload-scale": UploadScaleDemo,
   "over-under-drive": OverUnderDriveDemo,
+  loud: LoudDemo,
+  weak: WeakDemo,
+  gulp: GulpDemo,
   "copy-bloom": CopyBloomDemo,
   "copycat-button": CopycatButtonDemo,
   "sentence-dialog": SentenceDialogDemo,
@@ -121,6 +127,9 @@ export const plays: Record<string, Play> = {
   "undo-crank": playUndoCrank,
   "upload-scale": playUploadScale,
   "over-under-drive": playOverUnderDrive,
+  loud: playLoud,
+  weak: playWeak,
+  gulp: playGulp,
   "copy-bloom": playCopyBloom,
   "copycat-button": playCopycatButton,
   "sentence-dialog": playSentenceDialog,

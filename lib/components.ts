@@ -12,9 +12,11 @@ import { deployKey } from "@/content/components/deploy-key";
 import { dropSearch } from "@/content/components/drop-search";
 import { fishingSearch } from "@/content/components/fishing-search";
 import { flagFuseBox } from "@/content/components/flag-fuse-box";
+import { gulp } from "@/content/components/gulp";
 import { holdToScribble } from "@/content/components/hold-to-scribble";
 import { kettleLoader } from "@/content/components/kettle-loader";
 import { lostMap404 } from "@/content/components/lost-map-404";
+import { loud } from "@/content/components/loud";
 import { missingOTabs } from "@/content/components/missing-o-tabs";
 import { notFoundDrop } from "@/content/components/not-found-drop";
 import { notFoundTunnel } from "@/content/components/not-found-tunnel";
@@ -38,6 +40,7 @@ import { tinCanNotice } from "@/content/components/tin-can-notice";
 import { undoCrank } from "@/content/components/undo-crank";
 import { undoOrGone } from "@/content/components/undo-or-gone";
 import { uploadScale } from "@/content/components/upload-scale";
+import { weak } from "@/content/components/weak";
 import { wordsThatPoint } from "@/content/components/words-that-point";
 import type { Values } from "@/lib/usage";
 
@@ -136,6 +139,9 @@ export const components: ComponentEntry[] = [
   undoCrank,
   uploadScale,
   overUnderDrive,
+  loud,
+  weak,
+  gulp,
 ];
 
 /** The ones shown on the first page. The last place there goes to a link to all of them. */

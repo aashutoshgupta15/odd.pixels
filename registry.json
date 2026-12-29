@@ -559,6 +559,51 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "loud",
+      "type": "registry:ui",
+      "title": "Loud",
+      "author": "Aashutosh Gupta",
+      "description": "A volume control that is the word LOUD, stacked from loose plates. Push it into the floor to turn it down, pull it up until it runs hot, and slap it to mute. The plates jump to your music.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/loud.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "weak",
+      "type": "registry:ui",
+      "title": "Weak",
+      "author": "Aashutosh Gupta",
+      "description": "A password field that shows how strong the password is with a heavy ball. The ball lies on the word: WEAK is jelly and gives way, OKAY is rubber, and STRONG is steel. Lift the ball and drop it to feel it.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/weak.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "gulp",
+      "type": "registry:ui",
+      "title": "Gulp",
+      "author": "Aashutosh Gupta",
+      "description": "A file upload that is the word gulp, made of one rubber tube. Feed a file to the open end and it goes down as a lump. Where the lump is, is how much has been uploaded.",
+      "dependencies": ["three"],
+      "devDependencies": ["@types/three"],
+      "files": [
+        {
+          "path": "components/ui/gulp.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

@@ -59,7 +59,7 @@ export const shapes = {
     ],
     move: (t, { moves }) => (moves ? { y: -3 * min(beat(t, 1.6, 1.1) * 2, 1) } : {}),
     words: ["otp", "padlock", "lock", "code", "password", "login", "sign", "secure"],
-    slugs: ["otp-padlock", "ticket-punch-code"],
+    slugs: ["otp-padlock", "ticket-punch-code", "weak"],
   },
   coin: {
     rows: [
@@ -292,8 +292,8 @@ export const shapes = {
       ".....ggggg.....",
     ],
     move: (t, square) => spin(t * 2.6, square),
-    words: ["record", "music", "vinyl", "sound"],
-    slugs: ["commit-vinyl"],
+    words: ["record", "music", "vinyl", "sound", "volume"],
+    slugs: ["commit-vinyl", "loud"],
   },
   calendar: {
     rows: [
@@ -361,7 +361,7 @@ export const shapes = {
     ],
     move: (t, { moves }) => (moves ? { y: -beat(t, 1.1, 0.9) * 2.4 } : {}),
     words: ["upload", "file", "files", "drop"],
-    slugs: ["upload-scale"],
+    slugs: ["upload-scale", "gulp"],
   },
   question: {
     rows: [

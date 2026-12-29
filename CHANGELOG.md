@@ -44,6 +44,9 @@
 - Undo crank, the thirty-ninth component.
 - Upload scale, the fortieth component.
 - Over under drive, the forty-first component.
+- Loud, the forty-second component.
+- Weak, the forty-third component.
+- Gulp, the forty-fourth component.
 - A page with every component and a search box. The first page shows five of them.
 - Favourites: a heart on every component, and a filter on the components page. They’re saved in the visitor’s browser.
 - The title of the components page breaks into squares that turn into things from the library, and into what you search for.
