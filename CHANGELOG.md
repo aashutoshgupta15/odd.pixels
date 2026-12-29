@@ -46,6 +46,7 @@
 - Over under drive, the forty-first component.
 - A page with every component and a search box. The first page shows five of them.
 - Favourites: a heart on every component, and a filter on the components page. They’re saved in the visitor’s browser.
+- The title of the components page breaks into squares that turn into things from the library, and into what you search for.
 - Used: copying a component’s code ticks it, and a filter on the components page lists the ones a visitor has used.
 - A section for landing pages, which are coming soon.
 - Components play by themselves on their cards.

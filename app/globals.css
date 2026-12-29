@@ -72,7 +72,8 @@ pre {
   outline-offset: 4px;
 }
 .wrap {
-  padding-inline: clamp(24px, 17vw - 84px, 320px);
+  --side: clamp(24px, 17vw - 84px, 320px);
+  padding-inline: var(--side);
 }
 
 @media (prefers-reduced-motion: reduce) {

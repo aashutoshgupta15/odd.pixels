@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PixelTitle } from "@/components/docs/pixel-title";
 import { Groups } from "@/components/site/groups";
 import { Library } from "@/components/site/library";
 import { repoUrl, site } from "@/lib/site";
@@ -19,11 +18,12 @@ export default function ComponentsPage() {
         <Link href="/">Back to Oddpixels</Link>
         <a href={repoUrl}>GitHub</a>
       </header>
-      <PixelTitle>Components</PixelTitle>
-      <p className="lead">
-        For designers and developers. Watch each one here, then open it to try it and copy the code.
-      </p>
-      <Library />
+      <Library title="Components">
+        <p className="lead">
+          For designers and developers. Watch each one here, then open it to try it and copy the
+          code.
+        </p>
+      </Library>
       <Groups />
     </main>
   );
